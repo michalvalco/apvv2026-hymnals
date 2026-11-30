@@ -73,7 +73,7 @@
 
 **What was changed in the v2 copy (tracked).** fn. 38 now cites *Sněmy české* IV, p. 197, for the verbatim 1575 formula. The Hrejsa reference stays, with p. 711 and a note that his 1609/10 text reads "duchovně a podstatně", plus a pointer to his variants on p. 292. Nothing else in the footnote was changed. *Yellow, Claude Code's choice; the alternative is to quote Hrejsa's wording in the body and cite p. 711 alone. Michal can reject the tracked change.*
 
-**For decision H (CB art. XIII sentence; not inserted):** cite *Sněmy české* IV, p. 195 (1575 text: "…nepřinášejí takovým odpuštění hříchův a spasení ale hrozný soud a zatracení"), or Hrejsa, p. 710 (1609/10 text, modern spelling: "…hříchů a spasení, ale hrozný soud a zatracení"). The Czech in the draft sentence in `Revision_Notes.md` row (1) follows the 1575 spelling, so *Sněmy české* p. 195 matches it.
+**For decision H (CB art. XIII sentence):** **INSERTED in the v2 copy as a tracked change** (approved by Michal 2026-11-30). It follows "…absent from the CB’s 1575 articulation." and keeps the draft wording, with a new footnote citing *Sněmy české* IV, p. 195 (1575 text) and Hrejsa, p. 710 (1609/10 text). **This new note becomes fn. 39, so the article's former fn. 39–41 are now 40–42**; fn. 27 and fn. 38 keep their numbers. Pages: cite *Sněmy české* IV, p. 195 (1575 text: "…nepřinášejí takovým odpuštění hříchův a spasení ale hrozný soud a zatracení"), or Hrejsa, p. 710 (1609/10 text, modern spelling: "…hříchů a spasení, ale hrozný soud a zatracení"). The Czech in the draft sentence in `Revision_Notes.md` row (1) follows the 1575 spelling, so *Sněmy české* p. 195 matches it.
 
 ## 3. Bardejov Catechism (1581) on the Lord's Supper (Task 2)
 

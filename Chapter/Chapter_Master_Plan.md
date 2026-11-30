@@ -429,7 +429,7 @@ Significant decisions about the chapter's scope, approach, or conventions get lo
 - **HE fn. 27 and fn. 38: fixed in a v2 copy as tracked changes.** File: `Drafts/…Final for HE (citation-fixes) v2.docx`; the original is untouched. Evidence is in `Sources/Verification_HE_fn27_fn38.md`.
   - fn. 27: the English quote is **Ep. VII ¶16 (thesis 7)**, Triglotta Latin p. 812 / English p. 813, with SD VII ¶60 as cross-reference. The "Veracissime…" Latin was not verbatim from the edition and is replaced.
   - fn. 38: the article's "duchovně **i** podstatně" is the 1575 text in *Sněmy české* IV (1886), p. 197. Hrejsa 1912 (now located in MZK Kramerius) prints the 1609/10 text "duchovně **a** podstatně" at p. 711.
-  - The art. XIII page for decision H is *Sněmy české* IV, p. 195 (Hrejsa p. 710); the sentence is not inserted.
+  - Decision H: the CB art. XIII clarifying sentence is **inserted in the v2 copy as a tracked change** (approved by Michal 2026-11-30), citing *Sněmy české* IV, p. 195, and Hrejsa p. 710 in a new fn. 39. The former fn. 39–41 become 40–42.
 - **Bardejov Catechism (1581) on the Supper.** Read from the facsimile pages of the SNK 2013 edition. BK p. 36, ll. 17–21: "Geſt prawé Tielo a prawa Krew Pána naſſeho Gežijſſe Kryſta / nám Křeſtiánům k Gedenij a ku Pitij / pod ſpůſobu Chléb a Wijna / od ſamého Kryſta Pána vſtanowéna". This is Luther's "der wahre Leib und Blut … unter dem Brot und Wein", **with "prawé"**.
   - Worthiness (BK p. 38, ll. 16–28) is faith in "Za wás". It is silent on what the unworthy receive (M1 silent), as in Luther's Small Catechism.
   - Consequence (matrix data issue 5): the omission of "pravé" in AC 1581 is specific to that compilation, not to print as a medium.
