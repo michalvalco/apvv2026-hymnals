@@ -61,6 +61,8 @@ The transfer of hymns from Czech Reformation sources (particularly Unity of Bret
 
 ## Scope and Approach (decided 2026-05-10 — Option B: directional reception)
 
+> **Superseded in part, 2026-11-30.** The approach below stands. The time frame it states (1530 to the late 18th century) is narrowed to a **core period of 1575–1636**, with the 18th century only marginal (decision A). The "Bardejov Catechism (1556)" is the Slovak print of **1581**; 1556 is the date of Stöckel's Latin *Catechesis*. The current wording is in `Outline.md` §1.1 (v0.3); see the Status Update of 2026-11-30 at the end of this file.
+
 This chapter undertakes a dogmatic comparison of three confessional currents — Augsburg Lutheranism, Old and Neo-Utraquism, and the Unity of Brethren — as these doctrinal positions surface in liturgical and hymnological practice between the consolidation of the Confessio Augustana (1530) and the late phase of Slovak Lutheran orthodoxy in the eighteenth century. The methodological wager of the chapter is that liturgical use and hymnic text constitute a more candid record of confessional theology than the apologetic genres of normative documents alone: what congregations sang and prayed reveals what they actually believed, often more faithfully than what their representatives signed. The methodology is enacted in David R. Holeton's "Evolution of Utraquist Liturgy" (*Studia Liturgica* 25/1, 1995) and the nine BRRP essays that built on it; this chapter extends Holeton's *lex orandi, lex credendi* approach into the Slovak Lutheran reception field that he never lived to complete.
 
 That methodological commitment carries an evidentiary consequence. The *lived theology* record between these three confessional families is not symmetric. It is shaped by a directional flow of textual material — Czech Reformation sources moving into Slovak Lutheran reception, and there undergoing dogmatic re-framing. The Cithara Sanctorum (Tranovský, 1636+) is the most consequential instance of this reception, but not the only one: the Bardejov Catechism (1556) modifies Luther's Small Catechism within a Slovak humanist register, and Leonard Stöckel's annotations on Melanchthon's *Loci Communes* (1561) construct a Wittenberg–Bardejov Lutheran identity that defines itself partly against Czech Reformation alternatives. The doctrinal asymmetry that this directional flow produces is not an artefact of source availability — it is a feature of the historical phenomenon itself.
@@ -179,3 +181,65 @@ Targeted refinements of `Drafts/The Cithara Sanctorum (Theologos) first complete
 - Decision pending: target venue. Theologos vs. *Historia Ecclesiastica* (Scopus). Title and abstract may need light reframing if redirecting.
 
 *Last updated: 2026-05-10, evening session.*
+
+
+---
+
+## Status Update — 2026-11-30 (scope-decision session + Claude Code sync)
+
+**Phase:** Phase 2 (source documentation) continues; the Phase 3 pilot for §4.1 is prepared. No chapter prose has been drafted. *(This repo has no separate session log; these status updates serve as one. For what happened between 2026-05-10 and 2026-11-30, see the table in `Chapter/Chapter_Master_Plan.md`, "Current state".)*
+
+### Decisions taken (Michal, Thinking-Layer session, Claude.ai Project)
+Verbatim wording and translation are in `Chapter/Chapter_Master_Plan.md`, decision log v0.5.
+- **A.** Core period **1575–1636**; the 18th century only marginally. The contractual title is unchanged.
+- **B.** Each §4 locus ends with a **reception test** (one or two hymn pairs); §5 becomes a **short synthesis** of the register spectrum CB → AC → BA → CS.
+- **C.** **Stöckel and the Bardejov Catechism** go into the intra-Lutheran register line; overlap with Klátik is accepted.
+- **D.** The **Confessio Bohemica 1575** is the irenic baseline, read article by article, in **all four loci**.
+- **E.** **AC 1581** is a Lutheran-aligned witness carrying Utraquist liturgical residue; old-Utraquist positions are to be sourced from genuinely Utraquist witnesses.
+- **F.** Chapter language **English** (confirms 2026-05-10).
+- **G.** Root **`Outline.md` is canonical**; `Chapter/Chapter_Outline.md` is marked superseded.
+- **H.** One clarifying sentence on CB art. XIII goes into the HE article. **Michal edits the `.docx`.**
+- **I.** Acquire and process **Zemek 2006** on Pressius's agenda (done).
+
+Claude's proposals (labelled as such, **not** decisions): PAIR_006 anchors §4.1(c), superseding the v0.1 "§5 sub-component" decision; §5's content; the open question of a multi-dimensional spectrum. All are in the v0.5 log.
+
+### Outputs
+- **Thinking-Layer session:**
+  - `Chapter/Diagnostic_Matrix_L1_Eucharist_v0.2.md`, the §4.1 pilot matrix.
+  - `Sources/Verification_CB1575_ArtXI_XIII_XV.md`: art. XV = Lord's Supper; art. XIII = judgment language without *manducatio impiorum*; art. XV has "pravé tělo"; art. XI names a third mark of the church.
+  - `Sources/Zemek_2006.md`: Pressius affirms *manducatio impiorum*; his 1583 church order names the CB as a norm.
+  - Zemek PDF in `resources/`.
+  - A Slovak email to Sekelská, drafted outside the repo.
+- **Claude Code sync, branch `planning/2026-11-30-scope-decisions`:**
+  - `Chapter/Chapter_Master_Plan.md` → v0.5.
+  - Root `Outline.md` → v0.3: §1.1 scope, four-part locus template, §5 synthesis, moved-items table.
+  - Superseded banner on `Chapter/Chapter_Outline.md`.
+  - `CLAUDE.md`, `Chapter/README.md` and `Claude_Desktop_Project_Instructions.md` synced.
+  - `Revision_Notes.md`: HE pre-submission block.
+  - Taxonomy fixes, with a `CHANGELOG.md` [Unreleased] entry.
+  - `Sources/Source_Index.md` §XIII: five entries.
+  - The matrix renamed to v0.2.
+  - A `Gotchas.md` entry.
+- **Correction found during the sync:** the planning documents' "Bardejov Catechism (1556)" conflated Stöckel's Latin *Catechesis* (MS, 1556) with the Slovak printed Bardejov Catechism (Gutgesell, 1581). Both are now distinguished (Source Index §XIII).
+
+### Next priorities
+1. **Michal:**
+   - Paste the updated `Claude_Desktop_Project_Instructions.md` into the Claude.ai Project. The live Project still says the chapter will "likely be in Slovak".
+   - Send the Sekelská email.
+   - Review matrix v0.2 and the Red items in the v0.5 log.
+2. **HE article:**
+   - The two CRITICAL footnote fixes (fn. 27 FC locator; fn. 38 CB pinpoint page) are still unapplied in the tracked copy.
+   - The CB art. XIII sentence (H).
+   - Confirm the submission status.
+
+   See `Revision_Notes.md`.
+3. **§4.1 pilot data:**
+   - Fill the matrix ⚠ cells from the primary texts in `resources/`.
+   - Daniel 2011, pp. 33–35 (H1).
+   - The Eucharist sections of Stöckel's *Catechesis* and *Annotationes* and of the Bardejov Catechism.
+4. **Reception-test candidates:** Vajda 1944, pp. 74–84; Sekelská's intervention list; the Pressius 1584 hymn confession (Zemek s. 181).
+5. **Acquisitions:**
+   - *Coena Dominica Bohemica* (ARBI 6, 2006), for the Halama and Just agenda chapters and the old-Utraquist re-sourcing.
+   - Citable CB pagination: Hrejsa 1912 or *Sněmy české*.
+
+*Last updated: 2026-11-30.*

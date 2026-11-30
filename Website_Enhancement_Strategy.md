@@ -113,7 +113,7 @@ Five principles govern every recommendation in this document. They follow from t
 
 **P3. Scholar-editable data layer.** Domain data lives in `taxonomy/*.csv` files editable in any text editor or spreadsheet. Processing logic (TypeScript loaders, future build scripts) lives in code. The Sekelská-Klátik-Valčo team can update CSVs without touching code. This separation, already established in v0.1.0, is preserved and extended.
 
-**P4. Bilingual at every layer.** The chapter is in Slovak; the international audience reads English; the website chrome is bilingual SK/EN throughout. Every new page or component proposed here ships with both languages. Forbidden vocabulary (per CLAUDE.md and WEBSITE_BRIEFING) is enforced in copy review.
+**P4. Bilingual at every layer.** The chapter is in English (decided 2026-05-10, reconfirmed 2026-11-30; this sentence previously said Slovak); the Slovak audience reads Slovak; the international audience reads English; the website chrome is bilingual SK/EN throughout. Every new page or component proposed here ships with both languages. Forbidden vocabulary (per CLAUDE.md and WEBSITE_BRIEFING) is enforced in copy review.
 
 **P5. Cite-first, not flash-first.** Each new artefact (companion paper, refutation archive, chapter outline, source register entry) carries its own permalink, its own citation snippet (APA + BibTeX where applicable), and its own JSON-LD where relevant. The site rewards a scholar who arrives via Google Scholar with a complete scholarly record at the URL, not a JavaScript-only experience.
 
@@ -165,7 +165,7 @@ These five items leverage work already completed in `Drafts/`, `Chapter/`, and `
 
 **Open questions for Michal:**
 - Should the page be in `/cb1575/` (its own top-level), or nested as `/chapter/cb1575/` (under the chapter), or `/papers/cb1575/` (under papers)? (Recommendation: top-level `/cb1575/` because the page is a free-standing scholarly resource that survives the chapter's eventual completion.)
-- Bilingual: Slovak primary or English primary? (Recommendation: Slovak primary, since the formula is Czech-original and the chapter is Slovak; English secondary for international citation utility.)
+- Bilingual: Slovak primary or English primary? (Recommendation: Slovak primary, since the formula is Czech-original and the chapter is Slovak; English secondary for international citation utility.) *[2026-11-30 note: the premise "the chapter is Slovak" is superseded. The chapter is in English (decided 2026-05-10, reconfirmed 2026-11-30), so this recommendation should be revisited when website work resumes.]*
 
 ### A3. Four-Modes-of-Lutheranisation framing in `/hymn-pairs/`
 

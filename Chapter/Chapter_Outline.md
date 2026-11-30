@@ -1,3 +1,5 @@
+> **SUPERSEDED (2026-11-30).** The canonical outline is [`../Outline.md`](../Outline.md) (English; decision G, 2026-11-30). This file is retained unchanged as the Slovak port of the v02 annotation. Its structure, scope and language statements are historical; the chapter is written in English.
+
 # Osnova kapitoly — Dogmatická komparácia luteranizmu a českých konfesií
 
 **Plná osnova prenesená z dokumentu** `04 Projekty/2025 APVV Hymnals Klatik/Monografia/Valčo - Dogmatická komparácia luteranizmu a českých konfesií - Anotácia a osnova 02.docx` (verzia 02). Operatívny materiál (GEM persona, Deep Research prompty) z pôvodného dokumentu sem nebol prenesený — ostáva v archíve. Substantívna osnova (anotácia, štyri loci, metodológia, zoznam prameňov, sekundárna literatúra, štruktúra kapitoly) je prenesená v plnej forme.

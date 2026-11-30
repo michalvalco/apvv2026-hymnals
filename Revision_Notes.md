@@ -13,7 +13,7 @@ Track issues discovered during work that need attention in later revision passes
 
 ### Scope Boundaries (to confirm with PI)
 - Depth of musical/melodic analysis — Michal's focus is dogmatic/textual; Sekelská covers musicological dimension
-- Language of final chapter (Slovak vs. English)
+- ~~Language of final chapter (Slovak vs. English)~~ → **Resolved: English** (decided 2026-05-10; reconfirmed by Michal 2026-11-30, decision F). Slovak, Czech, Latin and German retained for quoted primary sources.
 - Relationship to other team members' chapters — avoid overlap, ensure complementarity
 
 ---
@@ -37,6 +37,19 @@ Track issues discovered during work that need attention in later revision passes
 | 2026-03-24 | §5 | Třanovský used Calvinist metric melodies (French psalm tunes) for his new texts — interesting tension: confessionally "foreign" melodies with Lutheran texts. Worth a paragraph in §5. | Low | Open |
 | 2026-03-24 | General | Grešová-Sekelská's dissertation (FiF UK 2020) — full CS hymn inventory with ~30 Bohemian melodic source identifications. Try to acquire via UK Bratislava library or request from author. | Medium | Open |
 | 2026-03-24 | General | ~~Benka 2024 is CC BY-SA 4.0 — freely citable. Confirm licence status for all other sources.~~ | ~~Low~~ | **Resolved** — CC BY-SA 4.0 confirmed in `Benka_2024.md`. Licence review for other sources remains a standing task. |
+
+### HE article — pre-submission checks (2026-11-30)
+
+The AC/BA article for *Historia Ecclesiastica*. Michal's latest version is "Valco - Agenda ceska a bystricka - Final for HE (citation fixes)"; a copy named `Drafts/Valco - Agenda ceska a bystricka - Final for HE (citation-fixes).docx` is tracked in the repo (added `8458a77`, the audit's corrected copy). **Michal edits the `.docx` himself; nothing below has been applied to it.** Submission status: to confirm with Michal. Of the June audit's four critical actions, the tracked copy already carries no. 1 (Daniel 2010 added to the bibliography) and no. 4 (Zenodo deposit title corrected), checked 2026-11-30. Nos. 2 and 3, both needing printed editions, are rows (2) and (3) below. Sources: `Audit_Report_2026-06-28.md`; `Sources/Verification_CB1575_ArtXI_XIII_XV.md`; `Chapter/Diagnostic_Matrix_L1_Eucharist_v0.2.md` §5.
+
+| Date | Section | Issue | Priority | Status |
+|---|---|---|---|---|
+| 2026-11-30 | HE art. / CB 1575 | **(1) CB art. XIII clarifying sentence.** Decided (H); Michal edits the `.docx`. Draft wording: *"Article XIII does warn that, for those who use the sacraments against Christ's institution, the sacraments bring 'not forgiveness of sins and salvation but dreadful judgement and damnation' (nepřinášejí takovým odpuštění hříchův a spasení ale hrozný soud a zatracení). It would be false, however, to read this as manducatio impiorum: the article speaks of what the sacrament brings the unworthy, not of what they receive, and on that question, the very one the Formula of Concord made decisive, the Confession keeps its silence."* The Czech quotation needs a **citable page** (Hrejsa 1912 or *Sněmy české*); the Wikisource export's p. 31 is not citable. | High | **Decided — Michal to apply** |
+| 2026-11-30 | HE art. / fn. 27 | **(2) FC locator. CRITICAL.** Flagged in `Audit_Report_2026-06-28.md` (item 2; Critical action 2): the *manducatio indignorum* statement is standardly **SD VII §60 (≈ Triglotta pp. 983–985)**, not §16 / p. 990; the printed Latin may be a paraphrase, not a transcription. **Still unapplied**: the tracked "Final for HE (citation-fixes)" copy still reads "(Triglot ed., p. 990, §16)" (checked 2026-11-30). Verify both locator and Latin against the printed Triglotta. | **Critical** | Open |
+| 2026-11-30 | HE art. / fn. 38 | **(3) Pinpoint page for the CB quote.** Flagged in the June audit (item 3; Critical action 3). **Still unapplied**: the tracked copy cites Hrejsa 1912 with the range "pp. 695 – 717" only (checked 2026-11-30). A direct quote needs its page. The article numbering in fn. 38 (art. XV) is correct (verification note §1). | **Critical** | Open |
+| 2026-11-30 | HE art. / M2 | **(4) M2 / "pravý" argument.** The article treats the absence of "pravý / substanciálny" in AC 1581 as moderation against post-1577 polemics, but "pravé tělo" is already in CB art. XV (1575) and CA X (German, 1530). A possible reformulation: AC 1581 omits even the standard "pravé"; the post-1577 diagnostic proper is M1 (*manducatio impiorum*). See the verification note §5. | High | **Michal's call** |
+| 2026-11-30 | HE art. / AC 1581 | **(5) Classification of AC 1581.** Halama (*Coena Dominica Bohemica*, 2006) reportedly lists it among agendas of Utraquist provenance (per Zemek 2006, s. 166, fn. 5; ⚠ not yet verified in Halama). The classification is compatible with decision E. Whether the article should acknowledge it is open. | Medium | **Michal's call** |
+| 2026-11-30 | HE art. / Pressius | **(6) Pressius as an optional comparator footnote.** Explicit *manducatio impiorum* in a Czech-language agenda of 1581–86 (Zemek 2006, s. 171, 180). It would show that the BA 1585 register is not specific to Upper Hungary. | Low | **Michal's call** |
 
 ---
 

@@ -20,6 +20,16 @@ A monograph chapter:
 
 **Dogmatická komparácia luteranizmu a českých konfesií (utrakvizmus, Jednota bratská) v zrkadle liturgických a hymnologických prameňov (16.–18. storočie)**
 
+**English working title:** *A Dogmatic Comparison of Lutheranism and the Czech Confessions (Utraquism, Unity of Brethren) in the Mirror of Liturgical and Hymnological Sources, 16th–18th Centuries: Reading Czech Reformation Sources through their Slovak Lutheran Reception*. **The chapter is written in English.** The canonical outline is the repo's root `Outline.md`.
+
+### Approach and scope (decisions of 2026-05-10 and 2026-11-30)
+- **Directional reception (Option B, 2026-05-10).** Comparison runs through reception rather than parallel exposition. The loci are read primarily through Slovak Lutheran sources adapting Czech Reformation material: *Cithara Sanctorum* (1636+); the Bardejov Catechism (Slovak, Bardejov 1581); Stöckel's Latin *Catechesis* (1556) and *Annotationes* on Melanchthon's *Loci* (1561); the regional agendas. Utraquist and Brethren positions appear as positions being received, modified or rejected.
+- **A. Core period 1575–1636.** The 18th century appears only marginally; the contractual title is unchanged.
+- **B. Reception test in every locus.** Each §4 locus ends with a reception test (one or two hymn pairs). §5 becomes a short synthesis of the register spectrum CB → AC → BA → CS. The Option B approach stays; only the placement of the reception work changes, since §5 is no longer the "argumentative pillar".
+- **C. Stöckel and the Bardejov Catechism** form the intra-Lutheran register line.
+- **D. The Confessio Bohemica 1575** is the irenic baseline, read article by article, in all four loci.
+- **E. Agenda Česká 1581** is a Lutheran-aligned witness carrying Utraquist liturgical residue. Old-Utraquist positions come from genuinely Utraquist witnesses.
+
 ### Core Thesis (working)
 The transfer of hymns from Czech Reformation sources (particularly Unity of Brethren kancionáls) into Slovak Lutheran worship through the Cithara Sanctorum involved systematic theological adaptation — a "Lutheranisation" — that reveals both the depth of dogmatic difference between these confessions and the surprising areas of convergence that linguistic proximity and shared anti-Catholic identity made possible. The *lex orandi, lex credendi* lens exposes tensions that normative confessional documents papered over, particularly in Eucharistic theology and ecclesiology.
 
@@ -33,15 +43,21 @@ The transfer of hymns from Czech Reformation sources (particularly Unity of Bret
 1. Comparative systematic analysis (normative documents per *locus*)
 2. Historical-critical contextualisation (political, social context; developmental phases)
 3. Lived theology analysis (*lex orandi, lex credendi* — hymns, prayers, liturgical orders)
-4. Reception history (*Rezeptionsgeschichte* — transfer and adaptation through Cithara Sanctorum)
+4. Reception history (*Rezeptionsgeschichte* — transfer and adaptation through Cithara Sanctorum; under Option B, the organising lens)
 
-### Proposed Chapter Structure
-1. Úvod (Introduction — TEPALIT context, objectives, methodology)
-2. Konfesionálny kontext (Historical overview of inter-confessional relations)
-3. Dogmatické profily (Characteristics of each confession)
-4. Komparatívna analýza (Core — organised by *loci*)
-5. Transfer a recepcia (Case study: Cithara Sanctorum adaptation)
-6. Záver (Conclusion)
+### Chapter Structure (synced 2026-11-30 with the root `Outline.md`)
+1. Introduction (TEPALIT context, objectives, methodology, scope statement; core period 1575–1636)
+2. Confessional Context (historical overview of inter-confessional relations)
+3. Dogmatic Profiles (Slovak Lutheran profile reconstructed; Utraquist and Brethren profiles presupposed as positions being received)
+4. Comparative Analysis (core, organised by *loci*). Each locus has four parts:
+   - (a) normative positions;
+   - (b) the CB 1575 article as irenic baseline;
+   - (c) the intra-Lutheran register line (Stöckel, Bardejov Catechism, AC 1581 / BA 1585);
+   - (d) a reception test.
+
+   §4.1 (Eucharist) is the pilot.
+5. Synthesis of the register spectrum CB → AC → BA → CS (short)
+6. Conclusion
 
 ## Working Context
 
@@ -59,7 +75,7 @@ The transfer of hymns from Czech Reformation sources (particularly Unity of Bret
 - **Existing research:** `04 Projekty/2025 APVV Hymnals Klatik/Monografia/Resources/`
 
 ### Current Phase
-Phase 1–2 transition (Literature Reconnaissance → Source Documentation)
+Phase 2 (Source Documentation), with the §4.1 pilot prepared (`Chapter/Diagnostic_Matrix_L1_Eucharist_v0.2.md`, 2026-11-30). Status and decision log: `Chapter/Chapter_Master_Plan.md`; latest status update: `Project_Overview.md`.
 
 ## How This Project Relates to Claude_Protocols
 
@@ -68,7 +84,7 @@ This Project follows the Research Paper Protocol (five phases) and the Collabora
 - **Decision zones:** Green/Yellow/Red as defined in Decision_Framework.md
 - **Interlocutor mode:** Available for thesis testing, conceptual exploration, source engagement
 - **Framework loyalty:** Operate within Michal's Christian Personalist framework. The chapter itself is historical-theological, but the underlying evaluative framework is personalist.
-- **Voice:** Michal's distinctive style (see Claude_Protocols Quality Standards). The chapter is in **English** (decided 2026-05-10; harmonized here 2026-08-08 — this file previously said "likely Slovak"). Slovak is retained for quoted primary sources where source-language fidelity matters.
+- **Voice:** Michal's distinctive style (see Claude_Protocols Quality Standards). The chapter is in **English** (decided 2026-05-10; harmonized here 2026-08-08 — this file previously said "likely Slovak"; reconfirmed by Michal 2026-11-30). Slovak is retained for quoted primary sources where source-language fidelity matters.
 - **Prose polish (pre-submission):** run the whole-manuscript polish per `Claude_Protocols/Prose_Polish_Protocol.md` (CP repo; six passes P1–P6, survey-first with sign-off gates) before the chapter converts for submission — the protocol's calibration notes exempt native Slovak *nie X, ale Y* and German *nicht X, sondern Y* constructions.
 
 ## Team Context

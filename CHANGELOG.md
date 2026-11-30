@@ -4,6 +4,37 @@ All notable changes to the TEPALIT Digital Companion are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/) and
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- `taxonomy/confessional_positions.csv`, row L1.1 / UTRAQUIST / NEO
+  (`reformed_ambiguity`): `source_reference` for the *Confessio Bohemica*
+  1575 corrected from "Art. XIX-XX" to **"Art. XV (+ art. XIII)"**. Art. XV
+  is the article on the Lord's Supper; art. XIII covers the sacraments in
+  general. Read in Czech on 2026-11-30; evidence in
+  `Sources/Verification_CB1575_ArtXI_XIII_XV.md`. The wrong number dated
+  from the file's creation (`e7408da`, 2026-03-24).
+
+### Changed
+
+- `taxonomy/confessional_positions.csv`, rows L1.1, L1.3 and L1.5 /
+  UTRAQUIST / OLD: marked **pending re-sourcing** in `notes`, following the
+  2026-11-30 decision that the Agenda Česká 1581 is a Lutheran-aligned
+  witness (neo-Utraquist provenance, Utraquist liturgical residue) and
+  cannot stand as the witness for old-Utraquist positions. No row was
+  deleted and no replacement source was invented. `primary_source_id`
+  remains `AgCeska_1581` until a genuinely old-Utraquist witness is
+  identified, and `epistemic_status` is unchanged (INTERPRETIVE).
+- `taxonomy/confessional_positions.csv`, rows L1.2 and L1.3 / UTRAQUIST /
+  NEO: a short note records that `AgCeska_1581` is kept as a neo-Utraquist
+  witness under the same decision.
+- `taxonomy/confessional_positions.csv`, row L1.1 / UTRAQUIST / OLD:
+  `source_reference` reduced to its locator ("Mass rite in Benka ed.
+  pp. 131-150"), as `SCHEMA.md` defines the field. The unverified claim
+  "elevation and adoration rubrics preserved" was moved, verbatim, into
+  `notes`, where it is flagged as unverified.
+
 ## [0.1.0] — 2026-05-07
 
 First public release of the TEPALIT Digital Companion. Tagged as the citable

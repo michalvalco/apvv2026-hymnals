@@ -11,7 +11,7 @@
 
 ## Michal's Deliverable
 
-A monograph chapter (horizon decided 2026-05-10 — chapter only, not book; the CS Theologos draft serves as precursor / potential §5 material rather than the seed of a separate book project for now).
+A monograph chapter (horizon decided 2026-05-10 — chapter only, not book; the CS Theologos draft serves as precursor material rather than the seed of a separate book project for now). **Written in English** (decided 2026-05-10; reconfirmed 2026-11-30). **Canonical outline:** the root `Outline.md` (decision G, 2026-11-30); `Chapter/Chapter_Outline.md` is a superseded Slovak port. Decisions of record: `Chapter/Chapter_Master_Plan.md`, decision log.
 
 **Slovak (contractual title):** Dogmatická komparácia luteranizmu a českých konfesií (utrakvizmus, Jednota bratská) v zrkadle liturgických a hymnologických prameňov (16.–18. storočie)
 
@@ -27,12 +27,20 @@ what was believed, often more faithfully than normative confessional documents.
 After local-resource inventory (May 2026), the chapter pursues comparison **through reception
 rather than parallel exposition**. The four loci are read primarily through Slovak Lutheran
 sources adapting Czech Reformation material: Cithara Sanctorum (1636+), the Bardejov Catechism
-(1556), Stöckel's annotations on Melanchthon's Loci Communes (1561), and the Agenda
+(Slovak print, Bardejov: Gutgesell, 1581), Stöckel's Latin *Catechesis* (MS, 1556) and his
+annotations on Melanchthon's Loci Communes (Basel 1561), and the Agenda
 of regional Lutheran communities. Where Utraquist or Brethren positions appear, they
 appear as positions being received, modified, or rejected. The chapter does not attempt
 parity of dogmatic-profile coverage between the three traditions; the asymmetry mirrors
 the historical phenomenon — Czech Reformation textual material flowing into Slovak
 Lutheran usage and there undergoing dogmatic re-framing.
+
+**Scope and placement (decisions of 2026-11-30; wording in `Chapter/Chapter_Master_Plan.md`, log v0.5):**
+- **A — core period 1575–1636** (CB 1575 → CS 1636); the 18th century only marginally. The contractual title (16.–18. storočie) is unchanged.
+- **B — reception test in every locus.** Each §4 locus ends with a test of one or two hymn pairs, and §5 becomes a short synthesis of the register spectrum CB → AC → BA → CS. This keeps the Option B approach above; it changes only *where* the reception work sits. In May, Option B made §5 the "argumentative pillar"; now the reception work is distributed into the loci and §5 reads them together.
+- **C — Stöckel and the Bardejov Catechism** form the intra-Lutheran register line in every locus. Overlap with Klátik's work is accepted.
+- **D — the Confessio Bohemica 1575 is a cross-locus axis.** It is read article by article as the irenic baseline in all four loci.
+- **E — AC 1581** is a Lutheran-aligned witness carrying Utraquist liturgical residue. Old-Utraquist positions must be sourced from genuinely Utraquist witnesses.
 
 ### Four Theological Loci
 
@@ -50,14 +58,22 @@ Lutheran usage and there undergoing dogmatic re-framing.
 
 ### Proposed Chapter Structure
 
-1. Introduction (TEPALIT context, objectives, methodology, **scope statement justifying the directional/reception approach**)
+*Synced 2026-11-30 with the canonical root `Outline.md` v0.3.*
+
+1. Introduction (TEPALIT context, objectives, methodology, **scope statement justifying the directional/reception approach**; core period 1575–1636)
 2. Confessional Context (historical overview of relations; political-cultural setting of source flow Czech → Slovak Lutheran)
 3. Dogmatic Profiles (Lutheran profile reconstructed from local primary corpus; Utraquist and Brethren profiles presupposed from secondary literature, summarised concisely as positions-being-received)
-4. Comparative Analysis (organised by *loci*; readings of Slovak Lutheran sources receiving and re-framing Czech material)
-5. **Transfer and Reception** — elevated under Option B from "case study" to argumentative pillar. Cithara Sanctorum Lutheranisation, Bardejov Catechism modification of Luther's Small Catechism, Stöckel's *Loci Communes* annotations as patterns of dogmatic re-framing
+4. Comparative Analysis, organised by *loci*. Each locus has four parts:
+   - (a) normative positions;
+   - (b) the relevant CB 1575 article as irenic baseline;
+   - (c) the intra-Lutheran register line: Stöckel's *Catechesis* and *Annotationes*, the Bardejov Catechism, AC 1581 / BA 1585 (PAIR_006 sits in §4.1(c));
+   - (d) a **reception test** (one or two hymn pairs, or a documented omission).
+
+   §4.1 is the pilot: `Chapter/Diagnostic_Matrix_L1_Eucharist_v0.2.md`.
+5. **Synthesis of the register spectrum** CB → AC → BA → CS. Short. Proposed content (not yet decided): the register synthesis, read marker by marker because the spectrum is multi-dimensional; Tranovský's editorial method; a brief 17th–18th-century outlook. *(Under Option B in May this section was the "argumentative pillar"; decision B of 2026-11-30 moved its three reception cases into the §4 loci.)*
 6. Conclusion
 
-The CS Theologos draft (in Drafts/) is precursor material that may feed §5 of this chapter — or seed a larger book project if scope expansion is warranted.
+The CS Theologos draft (in Drafts/) is precursor material. Its hymn-pair material may feed the §4 reception tests, and its editorial-method material §5; it could also seed a larger book project if scope expansion is warranted.
 
 ## Directory Layout
 
@@ -97,7 +113,7 @@ This project follows the Research Paper Protocol (five phases). Current phase no
 
 ### Writing
 - Michal's voice: conversational yet scholarly, dramatic sentence-length variation, rhetorical development
-- Language: **English for the chapter text** (decided 2026-05-10). Slovak retained for quoted primary sources where source-language fidelity matters; companion website will be bilingual (paused for now). Internal infrastructure and notes in English.
+- Language: **English for the chapter text** (decided 2026-05-10; reconfirmed 2026-11-30). Slovak retained for quoted primary sources where source-language fidelity matters; companion website will be bilingual (paused for now). Internal infrastructure and notes in English.
 - Framework: Christian Personalist, monotheistic — operate within this, critique from within
 - Forbidden words: "delve," "dive," "navigate," "leverage," "unlock," "crucial," "tapestry"
 - Pre-submission: run the whole-manuscript prose polish per `Claude_Protocols/Prose_Polish_Protocol.md` (CP repo; six passes P1–P6, survey-first with sign-off gates) before conversion for submission — it carries the German/Slovak calibration notes for quoted hymn material
@@ -115,12 +131,15 @@ This project follows the Research Paper Protocol (five phases). Current phase no
 - Regional confessions: Pentapolitana (1549), Heptapolitana (1559), Scepusiana (1569)
 - Cithara Sanctorum (Tranovský, 1636+)
 - Luther: Formula Missae (1523), Deutsche Messe (1526), De captivitate Babylonica (1520)
+- Stöckel: *Catechesis* (MS, 1556); *Annotationes* on Melanchthon's *Loci* (Basel: Oporinus, 1561). Bardejov Catechism (Slovak, Bardejov: Gutgesell, 1581). These form the intra-Lutheran register line (decision C).
+- **Agenda Česká (1581)** with the manuscript **Bystrická agenda (1585)** bound in the same exemplar; Benka 2024 critical edition; scans in resources. **Classification (decision E, 2026-11-30):** a Lutheran-aligned agenda of neo-Utraquist provenance carrying Utraquist liturgical residue. *Listed under "Utraquist" before 2026-11-30.* Do not use it as a witness for **old**-Utraquist positions. Halama (*Coena Dominica Bohemica*, 2006) reportedly counts it among Utraquist-provenance agendas (per Zemek 2006, s. 166, fn. 5).
 
 **Utraquist:**
 - Four Articles of Prague (1420), Basel Compacts (1436)
-- Agenda Česká (1581 — scans available in resources)
+- Old-Utraquist liturgical witnesses: to be identified (e.g. the agendas treated in Halama's chapter in *Coena Dominica Bohemica*, ARBI 6, 2006, to acquire). AC 1581 is now listed under Lutheran (decision E).
 - Jistebnický kancionál (c. 1420)
 - Jan Hus: De ecclesia (1413)
+- Comparator (Moravian, neo-Utraquist deanery): Pressius, *Agenda při večeři Páně* (Uherský Brod, 1581–86), via Zemek 2006
 
 **Unity of Brethren:**
 - Confessio Fidei (1535), Acta Unitatis Fratrum
@@ -129,7 +148,8 @@ This project follows the Research Paper Protocol (five phases). Current phase no
 - Jan Blahoslav: Musica (1558/1569)
 
 **Trans-confessional:**
-- Confessio Bohemica (1575)
+- Confessio Bohemica (1575): **cross-locus axis (decision D, 2026-11-30).** It is read article by article as the irenic baseline in all four loci, e.g. art. XV + XIII for the Eucharist and art. XI (a third mark of the church) for ecclesiology.
+  - Verified reading text: `Sources/Verification_CB1575_ArtXI_XIII_XV.md`. The Wikisource export in `resources/` is **not citable**; cite Hrejsa 1912 or *Sněmy české*, and Just/Rothkegel 2012 once acquired.
 - Biblia Kralická (1579–1593)
 
 ### Key Databases
