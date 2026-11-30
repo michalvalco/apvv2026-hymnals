@@ -122,7 +122,7 @@ Accordingly, the chapter pursues comparison **through reception rather than para
 
 **(d) Reception test**
 - **Hymn evidence** *(moved here from v0.2 §4.2)*: ecclesiological themes in spiritual songs
-- Candidate: PAIR_001 *Ay Panna* (L2.6, Utraquist Kolínský 1517 → CS; currently `chapter_section` §5 in `hymn_pairs.csv`)
+- PAIR_001 *Ay Panna* (L2.6, Utraquist Kolínský 1517 → CS): assigned to §4.2(d) in `hymn_pairs.csv` (approved by Michal, 2026-11-30)
 
 ### 4.3 Soteriológia a etika
 
@@ -150,7 +150,7 @@ Accordingly, the chapter pursues comparison **through reception rather than para
 
 **(d) Reception test**
 - Role of *bibličtina* (Kralice Bible language) as shared medium: linguistic proximity as both enabler and concealer of theological difference *(merged with the v0.2 §5.1 Case A bullet)*
-- Candidates: PAIR_004 / PAIR_005 (L4.5, BA 1585 → CS 1636 continuity; currently `chapter_section` §5 in `hymn_pairs.csv`); PAIR_003 manifest
+- Candidates: the PAIR_003 manifest (34 BA → CS hymns; `chapter_section` "§4(d) pool; §5", approved by Michal 2026-11-30). PAIR_004 / PAIR_005 (L4.5 continuity) stay in §5, also approved 2026-11-30.
 
 **Sources:** `BookConcord_1580`, `ConfBohem_1575` (all four loci, decision D), `AgCeska_1581`, `AgBratska_1585`, `Benka_2024`, `Zemek_2006`, `Stockel_Catechesis_1556`, `Stockel_Annotationes_1561`, `BardKat_1581`, `KancSamotul_1561`, `KancIvanc_1564`, `KancJisteb_1420`, `CitharaSanct_1636`; secondary: `David_1999`, `Holeton_Lit`, `GresovaSek_2023`, `Daniel_2011_Melanchton`, `CoenaDomBoh_2006` (⚠ to acquire)
 
@@ -164,6 +164,7 @@ Accordingly, the chapter pursues comparison **through reception rather than para
 - **The register synthesis.** What the four reception tests and register lines jointly show about CB 1575 → AC 1581 → BA 1585 → CS 1636.
   - ⚠ **Open (Michal's call):** the spectrum is multi-dimensional. CB has "pravé tělo" (sharper than AC on M2) yet is silent on M1, so the line must be read marker by marker, not as one soft-to-sharp scale.
 - **Tranovský's editorial method** *(kept from v0.2 §5.1 Case A)*: selection, adaptation, theological filtering (Grešová-Sekelská 2021, 2023; Vajda 1944; Ruščin 2019 on the post-1671 Levoča editions; Augustínová 2011 on the bibliographic infrastructure). The Sehnal four-stratum analytical grid for Czech baroque kancionál song. The Weisse 1531 → Lukáš → Tranovský → 19c-English transmission chain (Crews 2018) as a documented hymnological-transfer template.
+- **Regional-Lutheran continuity pairs** PAIR_004 (*Otče Nebeský Bože*) and PAIR_005 (*Neyswětegsij*), BA 1585 → CS 1636, stay in §5, together with the PAIR_003 manifest (approved by Michal, 2026-11-30).
 - **Framing principle:** `Chapter/S5_Chronology_Caveat.md` (Brethren material in CS is pre-Calvinisation stock; vector discipline). It applies wherever a Brethren → CS pair appears in a §4 (d) test.
 - **Brief 17th–18th-century outlook** (follows from decision A): how Czech Reformation material persisted in Slovak Lutheran use long after the Czech-Reformation institutional matrix collapsed.
 
@@ -187,7 +188,7 @@ The CS Theologos draft (in `Drafts/`) is precursor material. Under decision B it
 | §4.3 | Hymn lyrics / Lutheranisation question | §4.3(d) |
 | §4.4 | *Bibličtina* as shared medium | §4.4(d), merged with the §5.1 Case A bullet |
 | §5.1 Case A | Tranovský's editorial method; Sehnal grid; Weisse → Lukáš → Tranovský chain | §5 (synthesis) |
-| §5.1 Case A | Concrete pairs PAIR_001 / PAIR_004 / PAIR_005 / PAIR_006 | PAIR_006 → §4.1(c); PAIR_001 → §4.2(d) candidate; PAIR_004/005 → §4.4(d) candidates |
+| §5.1 Case A | Concrete pairs PAIR_001 / PAIR_004 / PAIR_005 / PAIR_006 | PAIR_006 → §4.1(c); PAIR_001 → §4.2(d); PAIR_004/005 stay in §5; PAIR_003 → §4(d) pool and §5 (assignments approved by Michal 2026-11-30) |
 | §5.1 Case A | *Bibličtina* medium | §4.4(d) |
 | §5.1 Case B | Bardejov Catechism modifying Luther's Small Catechism (Ďurovič, Skoviera, Stöckel circle) | §4.4(c), and the (c) line of every locus |
 | §5.1 Case C | Stöckel's *Annotationes* (1561); *Postilla* (1596); corpus pipeline | §4.4(c) / §4.3(c), and the (c) line of every locus |
