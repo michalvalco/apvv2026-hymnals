@@ -6,7 +6,7 @@
 >
 > The pair's substance (AC without *manducatio impiorum*; BA with it) is confirmed on pp. 76–77, and the BA there also has "prawe Tielo … prawa krew" (rkp. s. 35). The quotation and the page numbers need correcting once Michal has checked the printed book. See `Revision_Notes.md`, HE block, rows 7–8.
 
-**Status:** **VERIFIED** as of 2026-05-08.
+**Status:** **VERIFIED** as of 2026-05-08, **for the pair's substance only** (AC 1581 without *manducatio impiorum*; BA 1585 with it), as reconfirmed against the Benka PDF on 2026-11-30. **The quotations and Benka page locators in this dossier are under re-check (since 2026-11-30) and should not be treated as verified** until corrected; see the banner above.
 **Subject pair:** `PAIR_006_AC_BA_EUCHARIST` — Eucharistic stratification within one codex: Agenda Česká 1581 (moderate Czech printed register) → Bystrická agenda 1585 (manuscript supplement, hard Lutheran *manducatio impiorum*).
 **Trust signature upgrade:** `FACTUAL` / `DOCUMENTED` / **`PRIMARY_PENDING` → `VERIFIED`**.
 
