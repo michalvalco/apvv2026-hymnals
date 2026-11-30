@@ -1,12 +1,13 @@
 # Verification Dossier — PAIR_006_AC_BA_EUCHARIST
 
-> ⚠ **Re-check flagged 2026-11-30.** Against the Benka PDF in `resources/`:
-> - The AC quotation used below ("…tenť gest hodný Host k stolu Páně") is not in Benka or the edition. The text reads "…tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude" (Benka intro p. 77; edition p. 143).
-> - Benka's "pp. 78–79" are pp. 76–77 in that PDF.
->
-> The pair's substance (AC without *manducatio impiorum*; BA with it) is confirmed on pp. 76–77, and the BA there also has "prawe Tielo … prawa krew" (rkp. s. 35). The quotation and the page numbers need correcting once Michal has checked the printed book. See `Revision_Notes.md`, HE block, rows 7–8.
+> ✅ **Corrected 2026-11-30 against the Benka PDF in `resources/`** (printed page = PDF page − 1, from the running heads), at Michal's request with the PDF as the authority.
+> - The AC quotation formerly ending "…tenť gest hodný Host k stolu Páně" (not in Benka or the edition) is replaced by Benka's text, p. 77.
+> - The Benka locators formerly given as "pp. 78–79" / "p. 79" are now pp. 70 / 76–77.
+> - A sentence formerly quoted from Benka ("formulácie ktoré explicitnejšie smerujú k luteránskemu manducatio impiorum") does not occur in the PDF; it is replaced by his actual wording (§4 below).
+> - The pair's substance (AC without *manducatio impiorum*; BA with it) is confirmed on pp. 76–77, and the BA there also has "prawe Tielo … prawa krew" (rkp. s. 35).
+> - Print pagination: the PDF's running heads are the edition's own pages; whether the print issue paginates identically was not checked.
 
-**Status:** **VERIFIED** as of 2026-05-08, **for the pair's substance only** (AC 1581 without *manducatio impiorum*; BA 1585 with it), as reconfirmed against the Benka PDF on 2026-11-30. **The quotations and Benka page locators in this dossier are under re-check (since 2026-11-30) and should not be treated as verified** until corrected; see the banner above.
+**Status:** **VERIFIED** as of 2026-05-08 for the pair's substance (AC 1581 without *manducatio impiorum*; BA 1585 with it), reconfirmed against the Benka PDF on 2026-11-30. **The quotations and Benka page locators were corrected against that PDF on 2026-11-30** (see the banner above). Print pagination is still to be confirmed.
 **Subject pair:** `PAIR_006_AC_BA_EUCHARIST` — Eucharistic stratification within one codex: Agenda Česká 1581 (moderate Czech printed register) → Bystrická agenda 1585 (manuscript supplement, hard Lutheran *manducatio impiorum*).
 **Trust signature upgrade:** `FACTUAL` / `DOCUMENTED` / **`PRIMARY_PENDING` → `VERIFIED`**.
 
@@ -20,12 +21,12 @@ The two evidence rows feeding PAIR_006 carry verbatim Slovak quotes from Benka 2
 
 | Evidence row | Verbatim quote | Page in Benka 2024 |
 |---|---|---|
-| `AC1581_EUCH_DEFINITION` | "*Kdo giž z toho Chléba gij a z Kalicha pige a těm slowům, kteráž od Krysta slyssij a tomu nařízenij, kteréž od Krysta přigijmá, sylně wěřij, tenť gest hodný Host k stolu Páně.*" | p. 79 (cited by Benka from the Agenda Česká) |
-| `BA1585_EUCH_MANDUCATIO` | "*Tělo a Krew Syna Božijho*" received by the worthy "*k spasenij*" and by the unworthy "*ne k spasenij, ale k zatraczenij wěčnemu*" | pp. 78–79 (cited by Benka from the Bystrická agenda) |
+| `AC1581_EUCH_DEFINITION` | "*Kdo giž z toho Chléba gij a z Kalicha pige a těm slowům, kteráž od Krysta slyssij a tomu nařízenij, kteréž od Krysta přigijmá, sylně wěřij, tenť zůstáwá v Pánu Krystu a Krystus w něm, a wěčně žiw bude.*" | p. 77 (cited by Benka from the Agenda Česká, s. 45: fol. 25r; edition text p. 143). *Corrected 2026-11-30; previously "…tenť gest hodný Host k stolu Páně", p. 79.* |
+| `BA1585_EUCH_MANDUCATIO` | "*Tielo a Krew Syna Božijho*" (p. 70) and "*pod spuosobom chleba prawe Tielo a pod spuosobem wijna prawa krew Syna Božijho*" (p. 76; rkp. s. 35: fol. 135v); the unworthy "*ne k spasenij, ale k zatraczenij wecžnemu prigimagij*" | pp. 70, 76 (cited by Benka from the Bystrická agenda; rkp. s. 37: fol. 136v). *Corrected 2026-11-30 to Benka's spelling and pages; previously pp. 78–79.* |
 
 Plus Benka's analytical observation grounding the modification claim:
 
-> "*Príslušné pasáže v nej [Agende českej] obsahujú napríklad zmienky o tele a krvi, bez prívlastkov typu 'pravý' či 'substanciálny'.*" (Benka 2024, p. 79)
+> "*Príslušné pasáže v nej [Agende českej] obsahujú napríklad zmienky o tele a krvi, bez prívlastkov typu 'pravý' či 'substanciálny'.*" (Benka 2024, p. 76)
 
 This is the textual evidence on which PAIR_006's `ADDITION` modification typology rests: the BA adds the hard *manducatio impiorum* formula absent from the AC printed text.
 
@@ -45,11 +46,11 @@ Verification trail satisfying this requirement:
    - [x] Cited claims verified against original — full text extracted and analysed
    - [x] Page numbers confirmed (edition pagination)
    - [x] No AI-fabricated content
-   - Plus: the Slovak verbatim quotes appear in the `## Notable Quotes` section with explicit page references (p. 79; pp. 78–79).
+   - Plus: the Slovak verbatim quotes appear in the `## Notable Quotes` section with explicit page references (corrected 2026-11-30 to pp. 70, 76–77).
 
 3. **The quotes used in PAIR_006's evidence rows match the verified-in-notes quotes**, character for character (allowing for the standard CSV-escape conventions on inner double-quotes). Cross-check performed 2026-05-08.
 
-4. **The modification claim** (BA adds *manducatio impiorum* absent from AC) is **Benka's own analysis**, not the project's inference. Per Benka 2024 pp. 78–79: "*formulácie ktoré explicitnejšie smerujú k luteránskemu manducatio impiorum*". The project is reporting Benka's documented finding; therefore `evidentiary_strength` correctly stays `DOCUMENTED` (not `INFERRED`).
+4. **The modification claim** (BA adds *manducatio impiorum* absent from AC) is **Benka's own analysis**, not the project's inference. Per Benka 2024, p. 76, after setting out the Bystrická agenda's *manducatio impiorum*: "*Je zaujímavé, že formulácie v takejto striktnej podobe sa nenachádzajú v tlačenej Agende českej.*" And p. 77: "*V prípade Bystrickej agendy teda zahrnutie daného učenia predstavuje reflexiu miestnych podmienok i tradície so špecifickými vieroučnými dôrazmi.*" *(Corrected 2026-11-30: this point previously carried a quotation, "formulácie ktoré explicitnejšie smerujú k luteránskemu manducatio impiorum", that does not occur in Benka.)* The project is reporting Benka's documented finding; therefore `evidentiary_strength` correctly stays `DOCUMENTED` (not `INFERRED`).
 
 The `VERIFIED` upgrade is therefore not an optical move — it formalises at the pair level what was already accomplished at the source-notes level.
 

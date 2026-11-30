@@ -1,10 +1,10 @@
 # Benka, Peter (ed.) — Agenda Neosoliensia: Agenda Czeská 1581 a Bystrická agenda 1585 (2024)
 
-> ⚠ **Check before relying on the quotes and pages below (flagged 2026-11-30).** Against the PDF in `resources/` (printed page = PDF page − 1):
-> - The AC quotation ending "…tenť gest hodný Host k stolu Páně" is **not** in Benka or the edition. The text reads "…tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude" (intro p. 77; edition p. 143; AC s. 45: fol. 25r).
-> - The "pp. 78–79" / "p. 79" locators for the AC/BA Eucharist passages correspond to **pp. 76–77** in that PDF.
->
-> Nothing below has been changed yet; see `Revision_Notes.md`, HE block, rows 7–8, and `Sources/Verification_HE_fn27_fn38.md` §4.
+> ✅ **Corrected 2026-11-30 against the Benka PDF in `resources/`** (printed page = PDF page − 1, from the running heads). Michal asked for the corrections on 2026-11-30, with the PDF as the authority.
+> - The AC quotation formerly ending "…tenť gest hodný Host k stolu Páně" is **not** in Benka or the edition; it is now replaced by Benka's text (p. 77).
+> - The Eucharist locators formerly given as "pp. 78–79" / "p. 79" are now pp. 70 / 76–77.
+> - The Bystrická quotations now follow Benka's spelling.
+> - Not re-checked: the other page locators in this note (e.g. confession pp. 73–77, the edition section ranges). See `Sources/Verification_HE_fn27_fn38.md` §4.
 
 ## Citation
 BENKA, Peter (ed.): *Agenda Neosoliensia.* (= Monumenta Linguae Slovacae, Vol. X; Documenta Theologico-Religionistica, Tomus 2). Bratislava: Univerzita Komenského, 2024. ISBN 978-80-223-5971-9 (print); 978-80-223-6072-2 (online). Available: https://stella.uniba.sk/texty/FIF_monumenta_linguae_slovacae_10.pdf
@@ -27,8 +27,8 @@ The Agenda Česká itself is a composite liturgical order compiled from several 
 - By the 1570s–80s, anti-crypto-Calvinist policing was intensifying. Georg Creutzer's handbook for identifying hidden Calvinists listed suspicious theological positions including denial of *manducatio impiorum* (unworthy reception of Christ's body and blood). (pp. 77–78)
 
 **Eucharistic theology in the Agenda Česká — key finding for §4.1:**
-- Benka observes that the Agenda Česká's Eucharistic language is **more moderate** than the strict Lutheran confessional polemic of the period. The communion rite mentions "body and blood" (*tělo a krev*) without the qualifying adjectives "true" (*pravý*) or "substantial" (*substanciálny*) that characterised hardcore Lutheran anti-Reformed polemic. (pp. 78–79)
-- The *Bystrická agenda*, by contrast, contains formulations that more explicitly point toward Lutheran *manducatio impiorum* — the teaching that the real presence is independent of the communicant's worthiness, and unworthy reception brings condemnation. Benka notes repeated mentions that communicants receive "Tělo a Krew Syna Božijho" and that unworthy recipients receive "ne k spasenij, ale k zatraczenij wěčnemu." (pp. 78–79)
+- Benka observes that the Agenda Česká's Eucharistic language is **more moderate** than the strict Lutheran confessional polemic of the period. The communion rite mentions "body and blood" (*tělo a krev*) without the qualifying adjectives "true" (*pravý*) or "substantial" (*substanciálny*) that characterised hardcore Lutheran anti-Reformed polemic. (p. 76)
+- The *Bystrická agenda*, by contrast, contains formulations that more explicitly point toward Lutheran *manducatio impiorum* — the teaching that the real presence is independent of the communicant's worthiness, and unworthy reception brings condemnation. Benka notes that communicants are addressed as those who intend "take požijwati Tielo a Krew Syna Božijho pana Gežysse Krysta" (p. 70; rkp.), and the repeated mention that "pod spuosobom chleba prawe Tielo a pod spuosobem wijna prawa krew Syna Božijho Pana Gežysse Krysta" is received (p. 76; rkp. s. 35: fol. 135v). The unworthy "ne k spasenij, ale k zatraczenij wecžnemu prigimagij" (p. 76; rkp. s. 37: fol. 136v).
 - This difference between the printed Agenda Česká (more moderate, closer to a Czech irenic register) and the manuscript Bystrická agenda (more explicitly Lutheran-confessional) is significant: **it suggests a spectrum of Eucharistic expression even within a single liturgical codex**, with the handwritten local supplement being theologically "harder" than the printed Czech template.
 
 **Confession and Eucharist as linked practices:**
@@ -63,11 +63,11 @@ The Agenda Česká itself is a composite liturgical order compiled from several 
 - Funeral hymns (pp. 340–368)
 
 ## Notable Quotes
-> "Príslušné pasáže v nej [Agende českej] obsahujú napríklad zmienky o tele a krvi, bez prívlastkov typu 'pravý' či 'substanciálny'." (p. 79)
+> "Príslušné pasáže v nej [Agende českej] obsahujú napríklad zmienky o tele a krvi, bez prívlastkov typu 'pravý' či 'substanciálny'." (p. 76)
 - Context: Benka's observation that the Agenda Česká's Eucharistic language lacks the polemically sharpened qualifiers of strict Lutheran confessional documents. This is a key datum for §4.1 — the liturgical text (*lex orandi*) is theologically softer than what the normative confessional documents (*lex credendi*) would require.
 
-> "Kdo giž z toho Chléba gij a z Kalicha pige a těm slowům, kteráž od Krysta slyssij a tomu nařízenij, kteréž od Krysta přigijmá, sylně wěřij, tenť gest hodný Host k stolu Páně." (cited by Benka, p. 79, from the Agenda Česká)
-- Context: The Agenda's own definition of worthy communion — whoever eats the bread, drinks the cup, and firmly believes the words of Christ's institution. Notable for its emphasis on faith in the words of institution (Lutheran) without specifying the *mode* of presence.
+> "Kdo giž z toho Chléba gij a z Kalicha pige a těm slowům, kteráž od Krysta slyssij a tomu nařízenij, kteréž od Krysta přigijmá, sylně wěřij, tenť zůstáwá v Pánu Krystu a Krystus w něm, a wěčně žiw bude." (cited by Benka, p. 77, from the Agenda Česká, s. 45: fol. 25r; edition text p. 143)
+- Context: the closing sentence of the Agenda's admonition before communion. Whoever eats the bread, drinks from the cup and firmly believes the words he hears from Christ "remains in the Lord Christ and Christ in him, and will live eternally" (echoing John 6:56, 58). It stresses faith in the words of institution without specifying the *mode* of presence, and says nothing about the unworthy; Benka (pp. 76–77) contrasts this with the Bystrická agenda's *manducatio impiorum*. *Corrected 2026-11-30: this note previously gave the ending as "tenť gest hodný Host k stolu Páně", which is not in Benka or the edition.*
 
 ## Relation to TEPALIT Chapter
 - **Which locus/section:** §4.1 (Eucharist — primary liturgical evidence for Utraquist/neo-Utraquist practice), §4.2 (Ecclesiology — church discipline/excommunication orders), §2 (Confessional context — Benka's historical introduction), §5 (Transfer — connection to CS via Bystrická agenda hymns)
@@ -82,7 +82,7 @@ The Agenda Česká itself is a composite liturgical order compiled from several 
 
 ## Verification Status
 - [x] Cited claims verified against original — full text extracted and analysed
-- [x] Page numbers confirmed (edition pagination)
+- [x] Page numbers confirmed (edition pagination). **2026-11-30:** the Eucharist locators were found off by two against the PDF and corrected; see the banner above.
 - [x] No AI-fabricated content
 
 ## Notes

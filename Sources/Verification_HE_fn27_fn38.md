@@ -99,7 +99,7 @@
 - *Benka, p. 77*: "…sylně wěřij, **tenť zůstáwá v Pánu Krystu a Krystus w něm, a wěčně žiw bude**" (s. 45: fol. 25r).
 - *Edition text, p. 143*: "Kdož giž tak z toho Cleba gij / a z Kalicha pige / a těm slowům / kteráž od Krysta slyssij / a tomn nařijzenij / kterež od Krysta přigijmá / sylně wěřij / **tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude.**"
 - A whole-PDF search finds "hodn… host…" only at p. 230, in a prayer ("welmi nehodným hostem k této Nebeské Wečeři gsem").
-- The same misquotation is in `Sources/Benka_2024.md`, `Sources/Verification_PAIR_006.md` and `taxonomy/hymnic_evidence.csv` (`AC1581_EUCH_DEFINITION`). All are left unchanged for Michal.
+- The same misquotation was in `Sources/Benka_2024.md`, `Sources/Verification_PAIR_006.md` and `taxonomy/hymnic_evidence.csv` (`AC1581_EUCH_DEFINITION`). These were **corrected on 2026-11-30 at Michal's request**, along with a second non-existent Benka quotation ("formulácie ktoré explicitnejšie smerujú k luteránskemu manducatio impiorum") in the PAIR_006 dossier and the `BA1585_EUCH_MANDUCATIO` notes. Not yet corrected: the HE article itself, `website/src/pages/register-shift/index.astro`, and the old Theologos drafts in `Drafts/`.
 
 **New finding B: page numbers.**
 - In this PDF, Benka's discussion of the AC's "tele a krvi, bez prívlastkov typu 'pravý' či 'substanciálny'" and of the BA's *manducatio impiorum* runs **pp. 76–77**. The HE article and the repo cite pp. 78–79, which in this PDF are about marriage.

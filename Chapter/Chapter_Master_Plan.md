@@ -438,7 +438,7 @@ Significant decisions about the chapter's scope, approach, or conventions get lo
 - **HE article: two further critical items found while checking Benka** (`../Revision_Notes.md` rows 7–8):
   - The AC worthy-reception formula is misquoted in the article: "tenť gest hodný Host k stolu Páně" instead of "tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude".
   - Benka is cited at pp. 78–79 where the PDF in `resources/` has pp. 76–77.
-  - Neither is changed in the v2 copy; both are Michal's call. The same two issues run through `Sources/Benka_2024.md`, `Sources/Verification_PAIR_006.md` and the PAIR_006 data rows, which are **left unchanged pending Michal's check against the printed book**.
+  - Neither is changed in the v2 copy; both are Michal's call. The same two issues ran through `Sources/Benka_2024.md`, `Sources/Verification_PAIR_006.md` and the PAIR_006 data rows. **Those were corrected on 2026-11-30 at Michal's request**, with the Benka PDF as the authority: the quotation and the pages 76–77. A second non-existent Benka quotation ("formulácie ktoré explicitnejšie…") was replaced too.
 
 ---
 

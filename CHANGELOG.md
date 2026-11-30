@@ -40,6 +40,24 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and
   `PAIR_003_BA_CS_TARGET` §5 → **"§4(d) pool; §5"**. `PAIR_004` and
   `PAIR_005` stay §5; `PAIR_002` and `PAIR_006` (§4.1) are unchanged.
 
+### Fixed (quotations, 2026-11-30)
+
+- `taxonomy/hymnic_evidence.csv`, `AC1581_EUCH_DEFINITION`: `text_snippet`
+  corrected. The Agenda Česká worthy-reception formula ends "…tenť
+  zůstáwá v Pánu Krystu a Krystus w něm, a wěčně žiw bude" (Benka 2024,
+  p. 77; AC s. 45: fol. 25r; edition text p. 143), not "…tenť gest hodný
+  Host k stolu Páně", which does not occur in the source. The English
+  translation is corrected accordingly, and the `notes` locator is now
+  p. 76 (was pp. 78–79).
+- `taxonomy/hymnic_evidence.csv`, `BA1585_EUCH_MANDUCATIO`: `text_snippet`
+  aligned to Benka's transcription and pages (pp. 70, 76). `notes` no
+  longer carries the quotation "formulácie ktoré explicitnejšie smerujú k
+  luteránskemu manducatio impiorum", which does not occur in Benka; it
+  now quotes his actual remark (p. 76). `incipit` is unchanged.
+- `taxonomy/hymn_pairs.csv`, `PAIR_006_AC_BA_EUCHARIST`: Benka locators
+  in both arguments corrected to pp. 76–77 / p. 76 (were p. 79 /
+  pp. 78–79), checked against the edition PDF's running heads.
+
 ## [0.1.0] — 2026-05-07
 
 First public release of the TEPALIT Digital Companion. Tagged as the citable
