@@ -407,7 +407,7 @@ Significant decisions about the chapter's scope, approach, or conventions get lo
 *Build-layer findings and choices (Claude Code, 2026-11-30). Each is flagged for Michal's review.*
 
 - **Yellow: version number.** This revision is v0.5, not v0.4; see the numbering note in the header.
-- **Yellow: Bardejov Catechism dating corrected from 1556 to 1581.**
+- **Bardejov Catechism dating corrected from 1556 to 1581.** Raised as a Yellow item; **confirmed by Michal on 2026-11-30** ("Yes, correct"). The matrix's Group B row was then split into the two works.
   - *The two works.* The repo's "Bardejov Catechism (1556)" (Option B text, 2026-05-10) conflated two works:
     - **Stöckel's Latin *Catechesis D. Leonarti Stöckelii pro iuventute Bartphensi composita***, a manuscript dated "Anno 1556, 10. calend. Junii". The colophon was read on f. 55r of Michal's local scans. Michal's own Stöckel article cites it as Debrecen, Tiszántúli Református Egyházkerületi és Kollégiumi Levéltár, R 620/7 (see `../Drafts/Theologos_Style_Guide.md` §3.1).
     - **The Slovak printed *Bardejov Catechism***, i.e. *Katechysmus Dr. Martina Luthera*, printed by Dávid Gutgesell in Bardejov in **1581**. Evidence: the imprint page of the SNK facsimile edition (Martin, 2013; ISBN 978-80-8149-019-4; Michal's local final print mock-up) and a library catalogue record. Ďurovič's "Ako Bardejovský katechizmus modifikoval Luthera" concerns this print.

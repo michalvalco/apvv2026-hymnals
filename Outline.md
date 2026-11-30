@@ -266,7 +266,7 @@ The CS Theologos draft (in `Drafts/`) is precursor material. Under decision B it
   - **B:** §5 shrunk from "argumentative pillar" to a short synthesis of the register spectrum. The Option B approach is unchanged; the reception work is distributed into the loci.
   - **E:** AC 1581 classification noted in §3.2.
   - **G:** this file declared canonical.
-  - Bardejov Catechism dating corrected from 1556 to 1581, with Stöckel's *Catechesis* (1556) named separately.
+  - Bardejov Catechism dating corrected from 1556 to 1581, with Stöckel's *Catechesis* (1556) named separately (confirmed by Michal, 2026-11-30).
   - Source mapping kept and extended. Nothing deleted; every moved item is listed in the "Moved items" table after §5.
 - **v0.2 (2026-05-10).** Option B reframing applied: title gains English subtitle "Reading Czech Reformation Sources through their Slovak Lutheran Reception"; §1 expanded with full Scope and Approach statement; §3 reorganised asymmetrically (Slovak Lutheran reconstructed, Utraquist and Brethren presupposed-as-positions-being-received); §5 elevated from case study to argumentative pillar with three explicit reception cases (CS hymnody, Bardejov Catechism, Stöckel *Loci* annotations). Sources updated to reflect Tier 1 survey findings.
 - **v0.1 (2026-03-24).** Structural skeleton from annotation v02; symmetric *Dogmatická komparácia* framing; Source-to-Section mapping table populated.
