@@ -99,7 +99,15 @@
 - *Benka, p. 77*: "…sylně wěřij, **tenť zůstáwá v Pánu Krystu a Krystus w něm, a wěčně žiw bude**" (s. 45: fol. 25r).
 - *Edition text, p. 143*: "Kdož giž tak z toho Cleba gij / a z Kalicha pige / a těm slowům / kteráž od Krysta slyssij / a tomn nařijzenij / kterež od Krysta přigijmá / sylně wěřij / **tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude.**"
 - A whole-PDF search finds "hodn… host…" only at p. 230, in a prayer ("welmi nehodným hostem k této Nebeské Wečeři gsem").
-- The same misquotation was in `Sources/Benka_2024.md`, `Sources/Verification_PAIR_006.md` and `taxonomy/hymnic_evidence.csv` (`AC1581_EUCH_DEFINITION`). These were **corrected on 2026-11-30 at Michal's request**, along with a second non-existent Benka quotation ("formulácie ktoré explicitnejšie smerujú k luteránskemu manducatio impiorum") in the PAIR_006 dossier and the `BA1585_EUCH_MANDUCATIO` notes. Not yet corrected: the HE article itself, `website/src/pages/register-shift/index.astro`, and the old Theologos drafts in `Drafts/`.
+- The same misquotation was in `Sources/Benka_2024.md`, `Sources/Verification_PAIR_006.md` and `taxonomy/hymnic_evidence.csv` (`AC1581_EUCH_DEFINITION`). These were **corrected on 2026-11-30 at Michal's request**, along with a second non-existent Benka quotation ("formulácie ktoré explicitnejšie smerujú k luteránskemu manducatio impiorum") in the PAIR_006 dossier and the `BA1585_EUCH_MANDUCATIO` notes. The website's Register Shift page was corrected the same day. **In the HE article (v2 copy, tracked, approved by Michal 2026-11-30):**
+- The quotation now ends "…tenť zůstáwá v Pánu Krystu a Krystus w něm, a wěčně žiw bude."
+- The translation now ends "…he remains in the Lord Christ and Christ in him, and will live eternally."
+- Benka page numbers: body p. 79 → 77 and pp. 78 – 79 → 76 – 77; fn. 20 → p. 77; fn. 21 → p. 76; fn. 25 → p. 76; fn. 26 → pp. 70, 76.
+
+Not changed:
+- the article's normalised spellings of the BA formulae ("Tělo a Krew", "wěčnemu"; Benka prints "Tielo", "wecžnemu");
+- the phrase "the worthy receive it *k spasenij*", which Benka's text implies but does not print as such;
+- the old Theologos drafts in `Drafts/`.
 
 **New finding B: page numbers.**
 - In this PDF, Benka's discussion of the AC's "tele a krvi, bez prívlastkov typu 'pravý' či 'substanciálny'" and of the BA's *manducatio impiorum* runs **pp. 76–77**. The HE article and the repo cite pp. 78–79, which in this PDF are about marriage.
