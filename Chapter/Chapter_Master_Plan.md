@@ -1,8 +1,10 @@
 # Chapter Master Plan — TEPALIT Monograph Chapter
 
-**Version:** v0.3 (2026-05-09 — Phase 2 source-note creation kick-off; first two Tier-1 notes complete: Csepregi 2003, Hroboň 2011)
-**Last updated:** 2026-05-09
-**Working language:** English (internal collaboration record); chapter itself is in Slovak.
+**Version:** v0.5 (2026-11-30 — scope decisions A–I recorded; structure synced to "reception test in every *locus*, §5 as synthesis"; chapter language corrected to English throughout)
+**Last updated:** 2026-11-30
+**Working language:** English, for the chapter and for this internal record (chapter language decided 2026-05-10, reconfirmed 2026-11-30). Slovak, Czech, Latin and German are retained for quoted primary sources.
+
+> **Numbering note.** The 2026-11-30 instruction prompt called this revision "v0.4". The decision log below already carries a **v0.4** entry (2026-06-03), even though this header still read v0.3, so this revision is numbered **v0.5** to keep the log unambiguous.
 
 ---
 
@@ -10,17 +12,17 @@
 
 The chapter is one of the deliverables under APVV-24-0484 (TEPALIT, *Teologická paradigma liturgických a hymnologických prameňov v protestantskom prostredí strednej Európy*), 2025–2028. Michal Valčo is a participant on the grant (1,600 hours) and is responsible for the dogmatic-comparative dimension of the monograph; Adriana Sekelská is responsible for the musicological/hymnological reconstruction dimension; Miloš Klátik is the PI.
 
-The chapter performs a four-*loci* comparative dogmatic study of Lutheranism, Utraquism, and the Unity of Brethren as seen through liturgical and hymnological sources, and includes a transfer-and-reception case study centred on the *Cithara Sanctorum* (1636) and its Czech-Reformation source materials.
+The chapter performs a four-*loci* comparative dogmatic study of Lutheranism, Utraquism, and the Unity of Brethren as seen through liturgical and hymnological sources. Its core period is **1575–1636**, from the *Confessio Bohemica* to the first edition of the *Cithara Sanctorum*; the eighteenth century appears only marginally (decision A, 2026-11-30). Since 2026-11-30, the reception work is distributed into the *loci*: each §4 *locus* reads the relevant *Confessio Bohemica* 1575 article as an irenic baseline and ends with a reception test (one or two hymn pairs), and §5 becomes a short synthesis of the register spectrum CB → AC → BA → CS (decisions B and D).
 
-A preliminary publication (the Theologos paper, derived from PAIR_006, sitting in `../Drafts/`) develops one specific sub-finding from the chapter's source base — the AC 1581 / BA 1585 intra-codex stratification — into a focused English-language journal article. The chapter incorporates that finding as a case study within §5 (Transfer a recepcia) but is otherwise much broader in scope.
+A preliminary publication, the AC/BA article derived from PAIR_006, develops one specific sub-finding from the chapter's source base, the AC 1581 / BA 1585 intra-codex stratification, into a focused English-language journal article. It was drafted for *Theologos* and redirected to ***Historia Ecclesiastica*** (venue renamed across the site in commit `4a2ba57`, 2026-06-28); its status is recorded under "Current state" below. The chapter now places that finding in **§4.1(c)**, the intra-Lutheran register line (a consequence of decision B; see the 2026-11-30 log entry), and is otherwise much broader in scope.
 
 ### Definition of "done" for the chapter
 
-A submittable Slovak-language chapter draft of approximately 50,000 – 70,000 characters (a typical Slovak academic monograph chapter length, equivalent to roughly 8,000 – 12,000 words in English), comprising:
+A submittable **English-language** chapter draft of roughly 8,000 – 12,000 words (≈ 50,000 – 70,000 characters), comprising:
 
-- The six-section structure described in `Chapter_Outline.md` (Úvod → Konfesionálny kontext → Dogmatické profily → Komparatívna analýza → Transfer a recepcia → Záver)
-- Comprehensive coverage of all four theological *loci* in §4
-- The *Cithara Sanctorum* case study in §5 with PAIR_006 as a sub-component
+- The six-section structure of the canonical root outline `../Outline.md` (decision G, 2026-11-30): Introduction → Confessional Context → Dogmatic Profiles → Comparative Analysis → Synthesis of the register spectrum → Conclusion. (`Chapter_Outline.md` in this folder is the superseded Slovak port of the v02 annotation.)
+- Comprehensive coverage of all four theological *loci* in §4, each with (a) normative positions, (b) the relevant CB 1575 article as irenic baseline, (c) the intra-Lutheran register line, and (d) a reception test
+- PAIR_006 in §4.1(c); §5 as the cross-*locus* synthesis
 - A bibliography in the conventions of the TEPALIT monograph editorial board
 - The APVV-24-0484 funding acknowledgment
 
@@ -102,25 +104,35 @@ The chapter follows the Research Paper Protocol's five-phase structure (per the 
 
 ### Phase 3 — *Locus*-by-*locus* comparative drafting
 
-**Goal:** Draft §§3 and 4 of the chapter, working *locus* by *locus*. For each *locus*, produce: (a) normative-document comparison, (b) liturgical/hymnological illustration, (c) convergence/divergence/hybrid identification, (d) developmental analysis.
+**Goal:** Draft §§3 and 4 of the chapter, working *locus* by *locus*. Under decision B (2026-11-30), every §4 *locus* follows the same four-part template:
+- **(a) Normative positions.** Brief; the full profiles live in §3.
+- **(b) The CB 1575 as irenic baseline (decision D).** The relevant *Confessio Bohemica* article, read article by article, in all four *loci*.
+- **(c) The intra-Lutheran register line (decision C).** Stöckel and the Bardejov Catechism, then the AC 1581 / BA 1585 stratification, with comparators where they exist (e.g. Pressius for §4.1).
+- **(d) Reception test (decision B).** One or two hymn pairs, or a documented omission.
 
-**Status:** Not yet started.
+**Status:** Pilot prepared, drafting not started. `Diagnostic_Matrix_L1_Eucharist_v0.2.md` (Thinking Layer, 2026-11-30) is the §4.1 pilot: markers M1–M8, witnesses grouped by (a)–(c), and selection criteria for the (d) test. If the method holds in §4.1, the matrix template is cloned for L2–L4.
 
-**Sequence:** §4.1 (Eucharistia) → §4.2 (Ekleziológia) → §4.3 (Soteriológia) → §4.4 (Písmo a tradícia). Eucharistia goes first because the source base is most developed (PAIR_006, Benka 2024, Theologos paper); ecclesiology second because compass artifact provides scaffolding; soteriology and scripture/tradition last because their source bases are least developed.
+**Sequence:** §4.1 (Eucharist) → §4.2 (Ecclesiology) → §4.3 (Soteriology and Ethics) → §4.4 (Scripture and Tradition). The Eucharist goes first because its source base is the most developed: PAIR_006, Benka 2024, the HE article, the CB verification note and Zemek 2006. Ecclesiology is second, because CB art. XI's third mark of the church is already a ready-made L2 marker. Soteriology and Scripture/Tradition come last, because their source bases are the least developed.
 
-**Output per *locus*:** ~12,000 – 15,000 characters per locus in the chapter draft.
+**PAIR_006 placement (consequence of decision B; Claude's implementation note, not a separate decision by Michal).** PAIR_006 anchors §4.1(c), and `../taxonomy/hymn_pairs.csv` already assigns it §4.1. This supersedes the v0.1 decision "PAIR_006 enters as a sub-component of §5".
 
-### Phase 4 — Transfer-and-reception synthesis (§5)
+**Output per *locus*:** ~12,000 – 15,000 characters (≈ 2,000 – 2,500 words) per *locus* in the chapter draft, including its reception test. Indicative proportions from the matrix (§8): (a) ~15%, (b) ~25%, (c) ~35%, (d) ~25%.
 
-**Goal:** Draft §5 (Transfer a recepcia), the case-study chapter that integrates PAIR_006 within the broader *Cithara Sanctorum* reception narrative.
+### Phase 4 — Synthesis of the register spectrum (§5)
 
-**Status:** Not yet started; will benefit from the Theologos paper as anchoring scaffolding.
+**Goal:** Draft §5 as a **short synthesis** across the four *loci*: the register spectrum CB 1575 → AC 1581 → BA 1585 → CS 1636 (decision B).
 
-**Components:**
-- Tranovský's editorial method (per Grešová-Sekelská 2021, 2023)
-- PAIR_006 as a sub-finding (intra-codex stratification AC 1581 / BA 1585)
-- Selected hymn-pair case studies from the Theologos paper's broader source base
-- Receptive convergence and divergence patterns in Slovak Lutheran reception of Czech Reformation hymnody
+**How this relates to Option B (May 2026).** In May, Option B *elevated* §5 to an "argumentative pillar" carrying three reception cases. Decision B (2026-11-30) keeps the directional-reception approach unchanged and changes only *where* the reception work sits. It is now distributed into each *locus* as (c) and (d), so §5 shrinks to the synthesis that reads those results together.
+
+**Status:** Not yet started. Depends on the four (d) reception tests.
+
+**Components (Claude's proposal, 2026-11-30; not decided by Michal):**
+- The register synthesis: what the four *loci* jointly show about the CB → AC → BA → CS line
+- Tranovský's editorial method (per Grešová-Sekelská 2021, 2023), as the mechanism behind the CS end of the line
+- A brief 17th–18th-century outlook (this follows from decision A: the 18th century appears only marginally)
+- The `S5_Chronology_Caveat.md` framing principle stays available. It governs any Brethren → CS pair, now wherever such a pair appears in a (d) test.
+
+**Open question (Michal's call): the spectrum is multi-dimensional.** The CB 1575 has "pravé tělo" (sharper than AC 1581 on that marker) yet is silent on *manducatio impiorum*. "CB → AC → BA → CS" is therefore not a single line from soft to sharp; it has to be read marker by marker (matrix §1). How §5 frames this is undecided.
 
 ### Phase 5 — Revision and finalisation
 
@@ -130,7 +142,8 @@ The chapter follows the Research Paper Protocol's five-phase structure (per the 
 
 **Components:**
 - Integration pass (read all sections together)
-- Terminological consistency pass (Slovak academic register; coordinate with Klátik / Hanus on monograph-wide terminology decisions)
+- Terminological consistency pass (English academic register, with Slovak/Czech/Latin/German terms kept for quoted sources; coordinate with Klátik / Hanus on monograph-wide terminology decisions)
+- Whole-manuscript prose polish per `Claude_Protocols/Prose_Polish_Protocol.md` (P1–P6) before conversion for submission
 - Citation completeness pass
 - Bibliography assembly (per TEPALIT monograph editorial conventions, TBD)
 - Internal review (Klátik, Sekelská, Hanus)
@@ -187,14 +200,14 @@ These provide structural orientation but are not citable. They include:
 
 ### Sekelská — musicological/hymnological reconstruction
 
-Adriana Sekelská is responsible for the musicological/hymnological reconstruction dimension of TEPALIT, including the critical edition work on the *Cithara Sanctorum*. The chapter's §5 (Transfer a recepcia) draws on her published findings (Grešová-Sekelská 2021, 2023). The chapter will not duplicate her source-attribution and editorial-method work; it will cite her findings and ask the dogmatic question that her musicological work makes possible.
+Adriana Sekelská is responsible for the musicological/hymnological reconstruction dimension of TEPALIT, including the critical edition work on the *Cithara Sanctorum*. The chapter's per-*locus* reception tests and its §5 synthesis draw on her published findings (Grešová-Sekelská 2021, 2023). The chapter will not duplicate her source-attribution and editorial-method work; it will cite her findings and ask the dogmatic question that her musicological work makes possible.
 
-**Coordination point:** Before §5 is drafted, check with Sekelská whether any new findings from her ongoing work (post-2023) should be incorporated.
+**Coordination point:** Before the first reception test (§4.1(d)) is drafted, check with Sekelská whether any new findings from her ongoing work (post-2023) should be incorporated. A Slovak email requesting her 2016 *Slovenská hudba* article and a list of Tranovský's textual interventions was drafted on 2026-11-30 (outside the repo) for Michal to send.
 
 ### Klátik — PI and systematic-theology lead
 
 Miloš Klátik leads the project and the monograph. The chapter coordinates with the broader monograph in:
-- Terminological consistency (Slovak academic register; specific terminological choices to be coordinated)
+- Terminological consistency (the chapter is in English; Slovak/Czech technical terms and their rendering to be coordinated across the volume)
 - Citation conventions for the published volume (TBD by editorial board)
 - Chapter scope and length (TBD)
 
@@ -230,10 +243,10 @@ These conventions are inherited from the Theologos paper workflow and adapted fo
 
 ### Voice and style
 
-- Chapter language: Slovak academic register.
+- Chapter language: **English** (decided 2026-05-10; reconfirmed 2026-11-30, decision F). Slovak, Czech, Latin and German are retained for quoted primary sources, with translations.
 - Match Michal's distinctive style as documented in the Claude_Protocols Quality Standards.
 - Avoid the AI-cliché vocabulary documented in the user preferences.
-- Match Slovak academic conventions for the TEPALIT monograph (specific conventions TBD by editorial board).
+- Match the TEPALIT monograph's editorial conventions (specific conventions TBD by the editorial board).
 
 ### Audit and verification
 
@@ -252,27 +265,73 @@ These conventions are inherited from the Theologos paper workflow and adapted fo
 
 ## Current state and immediate next steps
 
-**Current phase status:** Phase 1 complete (audit pass 2026-05-09); Phase 2 in progress, with two Tier-1 source notes complete (Csepregi_2003, Hrobon_2011) and the priority list re-sequenced against in-session accessibility findings.
+*Rewritten 2026-11-30 from the repository itself: `git log --since=2026-05-09`, `../Project_Overview.md`, `../Audit_Report_2026-06-28.md` and `../taxonomy/hymn_pairs.csv`. The v0.3 text of this section (2026-05-09) is in git history.*
 
-**Immediate priorities (next 2–3 sessions):**
+**Current phase status:** Phase 2 (source documentation) continues. A Phase 3 pilot for §4.1 is prepared (`Diagnostic_Matrix_L1_Eucharist_v0.2.md`). **No chapter prose has been drafted.** The preliminary AC/BA article is in pre-submission state for *Historia Ecclesiastica*.
 
-1. **Tier-1 source-note creation, continued.** Two of the eight v0.2 Tier-1 items are done (Csepregi_2003, Hrobon_2011). Two have been reclassified to Tier 2 because their online-only access is blocked (Crews_2018 needs Comenius JSTOR proxy or ILL; Hrejsa_1912 needs ETF UK Praha library or ILL). The remaining four Tier-1 items are open-access and tractable in upcoming sessions: Ruščin_2019 (sav.sk), Csepregi_2004 (Hungarian-language *Lelkipásztor*), Puff_2018 (Cambridge Core *CEH*), David_1999 (JSTOR — to be re-tested for in-session access; if blocked, also reclassify to Tier 2). Recommended sequence: Ruščin_2019 first (open-access, complements Grešová-Sekelská on Levoča editions for §5), then Puff_2018 (orienting essay for §2 confessionalisation framing), then Csepregi_2004 (Hungarian-language vector of the same Pentapolitana redating debate Csepregi_2003 makes in German).
+### What has happened since v0.3 (2026-05-09)
 
-2. **Tier-2 acquisitions decisions** — Michal's call (still pending from session-opening). The cornerstone item is Just/Rothkegel 2012; secondary cornerstones are Haberkern 2016 (monograph) and Haberkern 2023 (R&RR article). Augustínová 2011 needs SNK Martin collegial route. Grešová-Sekelská 2016 *Slovenská hudba* is best obtained collegially from Adriana at the next TEPALIT meeting. Newly added to the Tier-2 queue: Souček 1933 (KB notes monograph) as a §4.4 prerequisite. Crews 2018 and Hrejsa 1912 have moved into this queue too — Crews via JSTOR institutional access, Hrejsa via print or ILL.
+| Date | What | Where |
+|---|---|---|
+| 2026-05-09 | Phase 2 source notes begun: `Csepregi_2003`, `Hrobon_2011`, `Ruscin_2019`, `Crews_2018` | `../Sources/` |
+| 2026-05-10 | **Option B pivot** (directional reception); local resource inventory (~206 items); four Tier-1 scholar surveys integrated into the Source Index (§VIII); David corpus integrated (`David_Corpus`, `Matousek_1931`, `Hruby_1939`); chapter language **English**; website paused (PRs #36, #37) | `../Project_Overview.md` 2026-05-10; `../resources/Local_Inventory.md` |
+| 2026-05-11 | Late-Utraquist source hunt (Source Index §IX.B); six local PDFs added (§X), incl. `Daniel_2011_Melanchton`; "Final for HE" version of the AC/BA article added to `../Drafts/` | `../Sources/Source_Hunt_LateUtraquist_2026-05-11.md` |
+| 2026-06-03/06 | `JHalama_2003` (partial); `S5_Chronology_Caveat.md`; Hrejsa 1912 elevated to co-cornerstone | decision log v0.4 below |
+| 2026-06-09/10 | Halama 2003 appendix transcribed in full: *Náprava, čili Napomenutí* (1584), ed. pp. 227–283, plus introductory study, bibliography and English summary | `../resources/Naprava_text_uplny_transkript.md` and companions |
+| 2026-06-28 | **Citation audit of the HE article**: 4 critical, 5 moderate, 8 minor issues, no fabrication; Source Index page-range fixes; Register Shift page (PR #38); venue renamed to *Historia Ecclesiastica* site-wide (`4a2ba57`) | `../Audit_Report_2026-06-28.md` |
+| 2026-08-01 – 08-24 | `Shkurlyateva_2025` (PR #39); prose-polish gate added to both instruction files; Claude Desktop instructions harmonised to English (`bd403e4`); Source Index §XII: `Kovacs_2025_BiblikusCseh`, `Kovacs_2025_Zavorka`, `Soltes_2025`, and the Kovács 2022/2024 catalogue and edition identified (PRs #40, #41) | `../Sources/Source_Index.md` §XI–XII |
+| 2026-11-30 | Thinking-Layer session with Michal: **decisions A–I**; `Diagnostic_Matrix_L1_Eucharist_v0.2.md`; `../Sources/Verification_CB1575_ArtXI_XIII_XV.md`; `../Sources/Zemek_2006.md` (Pressius). Claude Code then synced the planning documents, taxonomy and source registry (this revision) | decision log v0.5 below |
 
-3. **AI-reports verification audit** (`Drafts/Reports_Verification_Audit.md`) — newly tractable now that the audited Literature-Gap Report serves as comparative baseline. Tests which claims in the six AI-generated research reports survive against the audit-confirmed scholarly consensus.
+### State of the evidence base
 
-4. **Coordinate with Klátik and Sekelská** on (a) chapter target length and editorial conventions; (b) any post-2023 Sekelská findings to incorporate into §5.
+- **Hymn-pair dossiers** (`../taxonomy/hymn_pairs.csv`, 6 rows). Two are VERIFIED: PAIR_004 (BA → CS continuity) and PAIR_006 (AC → BA Eucharistic stratification, §4.1). PAIR_005 is PRIMARY_PENDING; PAIR_001 (Utraquist Marian → CS) is SECONDARY_ONLY; PAIR_002 (the only Brethren Eucharistic pair) is CONJECTURED/UNVERIFIED; PAIR_003 is a DEFERRED manifest of 34 BA → CS hymns. **There is not yet a verified pair for any of the four (d) reception tests.** PAIR_006 is a register-line witness for §4.1(c), not a hymn pair.
+- **CB 1575:** art. XI, XIII and XV read in Czech and verified (2026-11-30), from a non-citable Wikisource export. Citable pagination (Hrejsa 1912 or *Sněmy české*) is still needed.
+- **Taxonomy:** the CB article number in `confessional_positions.csv` has been corrected, and the three old-Utraquist Eucharist rows resting on AC 1581 are marked pending re-sourcing (decision E). See `../CHANGELOG.md` [Unreleased].
 
-**Medium-term priorities (next 4–6 sessions):**
+### HE article (preliminary publication from PAIR_006)
 
-5. **Begin §4.1 (Locus 1 — Eucharistia) drafting** *after* the CB-1575-refutation source notes (Hrejsa 1912 + Just/Rothkegel 2012 + Haberkern 2023) are in place. This is the *locus* with the most developed source base, the clearest argument structure (Theologos paper provides scaffolding), and the most consequential refutation. Expected output: ~12,000 – 15,000 characters of chapter draft.
+- **Venue:** redirected from *Theologos* to *Historia Ecclesiastica* (commit `4a2ba57`, 2026-06-28).
+- **Latest version:** "Valco - Agenda ceska a bystricka - Final for HE (citation fixes)". A copy named `Final for HE (citation-fixes).docx` is tracked in `../Drafts/` (added in `8458a77` as the audit's corrected copy); Michal's working copy may be newer.
+- **Submission status: to confirm with Michal.** Not guessed here.
+- **Open before submission** (details in `../Revision_Notes.md`, "HE article — pre-submission checks (2026-11-30)"):
+  - Two CRITICAL footnote fixes are still unapplied in the tracked copy: fn. 27 still reads "Triglot ed., p. 990, §16"; fn. 38 gives only the range "pp. 695 – 717", with no pinpoint page.
+  - The CB art. XIII clarifying sentence (decision H; Michal edits the `.docx`).
+  - Three of Michal's calls: the M2 / "pravý" argument, the AC 1581 classification wording, and a Pressius footnote.
 
-6. **Continue source-note creation for Phase 2 medium-term entries** — Lukáš Pražský, Jakoubek ze Stříbra, Confessio Fratrum 1535, Hus *De ecclesia*, Acta Unitatis Fratrum.
+### Immediate priorities (next 2–3 sessions)
+
+1. **Michal reviews** the matrix v0.2 and the open items in the 2026-11-30 log entry (spectrum framing, M2 / "pravý", AC classification wording, Pressius footnote, H1 on Stöckel).
+2. **HE pre-submission pass** (Michal edits the `.docx`): fn. 27, fn. 38, the CB art. XIII sentence; then confirm the submission status.
+3. **§4.1 pilot data:**
+   - Fill the matrix's ⚠ cells from the primary texts already in `../resources/`: Confessio Fratrum 1535 art. X, the Pentapolitana art. VII texts, CA X.
+   - Read Daniel 2011, pp. 33–35, for H1.
+   - Read the Eucharist sections of Stöckel's *Annotationes* (1561) and *Catechesis* (1556), and of the Bardejov Catechism (1581); see the dating note in the v0.5 log.
+4. **§4.1(d) candidates:**
+   - Vajda 1944, pp. 74–84 (attribution table).
+   - Sekelská's list of Tranovský's interventions (email drafted; Michal sends).
+   - The hymns in Pressius's 1584 hymn confession (Zemek 2006, s. 181).
+5. **Coordinate with Klátik** on target length and editorial conventions, and with Sekelská as above.
+
+### Pending items (carried as open)
+
+- **Sekelská email** — drafted 2026-11-30 outside the repo; Michal sends.
+- **Acquire *Coena Dominica Bohemica*** (ARBI 6, Praha: UK ETF, 2006; catalogue-verified, see the Source Index §XIII). The Halama (Utraquist agendas) and Just (Brethren agendas) chapters serve issue 3 of the matrix and the re-sourcing of the old-Utraquist taxonomy rows.
+- **Read Daniel 2011, pp. 33–35**, for matrix H1 (Stöckel's register). H1 is a Red-zone substantive claim: Michal judges.
+- **Identify the hymns of the Pressius hymn confession** (Zemek 2006, s. 181; MS f. 547a–550b), and check whether any reached CS 1636.
+- **Citable CB 1575 pagination:** Hrejsa 1912 (pp. 695–717) or *Sněmy české*. This serves the HE fn. 38 and the chapter.
+- Still carried from v0.3:
+  - Tier-1 notes not yet written: `Puff_2018`, `Csepregi_2004`, `David_1999`. The David_1999 apparatus is partly covered in `David_Corpus`.
+  - Tier-2 acquisitions: Just/Rothkegel 2012, Haberkern 2016/2023, Augustínová 2011, Souček 1933.
+  - The AI-reports verification audit.
+
+**Medium-term priorities:**
+
+6. Draft §4.1 once the pilot data are in. Then clone the matrix to L2 (CB art. XI's third mark of the church is the first candidate marker), L3 and L4.
+7. Re-source the old-Utraquist positions in the taxonomy from genuinely Utraquist witnesses (decision E).
 
 **Longer-term priorities:**
 
-7. Phases 3, 4, 5 per the schedule above. Ordering and pacing TBD by Michal's other commitments (Algorithmic Psyche series, CePOZiR proceedings, Glatz Jubileum, teaching platforms, mentoring program, Skopje conference paper).
+8. Phases 3, 4, 5 per the schedule above. Ordering and pacing TBD by Michal's other commitments (Algorithmic Psyche series, CePOZiR proceedings, Glatz Jubileum, teaching platforms, mentoring program, Skopje conference paper).
 
 ---
 
@@ -309,6 +368,57 @@ Significant decisions about the chapter's scope, approach, or conventions get lo
 - Flag (chapter framing): `GresovaSek_Prispevok` pp. 6–7 shows CS's adopted material is predominantly **Lutheran/German** (Závorkov 1602 + German translations the largest single group); the Brethren textual contribution is real but minority. The thesis's "Brethren kancionál → CS" emphasis must be calibrated to scale in §5. Also p. 9 (via Mocko): two "Calvinist errors" slipped Tranovský's Lutheran filter into CS — a §4.1/§5 footnote candidate.
 - Housekeeping — short-ID inconsistency (Michal's call): the 1912 *Česká konfesse* carries **two** short IDs — `Hrejsa_CeskaKonf` (Source_Index L97) and `Hrejsa_1912` (this plan + the two new notes). Distinct from the genuine `Hrejsa_LutKalv_1934` (the 1934 ČČH study). **RESOLVED 2026-06-03 (Michal's decision):** standardised on `Hrejsa_1912`; the former `Hrejsa_CeskaKonf` retired and propagated across `Source_Index.md` (defining entry + both cross-references) and `Sources/Hruby_1939.md`. The 1934 study is untouched.
 - Housekeeping — paths corrected: Windows user is `Michal Valco`; repo at `C:\Users\Michal Valco\Documents\OneDrive\Documents\GitHub\apvv2026-hymnals\` (note the nested `Documents\OneDrive\Documents`). `CLAUDE.md` grant-admin path prefix fixed and the canonical repo path recorded there. The earlier on-record prefix `C:\Users\valco\OneDrive\Documents\...` was wrong on both username and nesting.
+
+---
+
+**v0.5 (2026-11-30 — scope decisions A–I; Thinking-Layer session in the Claude.ai Project, with Michal present; synced into the repo by Claude Code on branch `planning/2026-11-30-scope-decisions`):**
+
+*Decisions taken by Michal on 2026-11-30, quoted verbatim with translation. The options he was choosing between are quoted in square brackets where his answer refers to them.*
+
+- **A. Time scope.** "zamerajme sa najmä na (a) Jadrom by bolo obdobie 1575–1636. (18. st. len okrajovo)" → The core period is **1575–1636**; the 18th century appears only marginally. The contractual title (16.–18. storočie) stays.
+- **B. Structure.** "súhlasím s (b)" [option (b): "Každý locus by končil 'testom recepcie' (jeden až dva páry piesní) a §5 by sa zmenil na krátku syntézu registrovej škály CB → AC → BA → CS."] → Each §4 *locus* ends with a **reception test** (one or two hymn pairs). §5 becomes a **short synthesis** of the register spectrum CB → AC → BA → CS.
+- **C. Stöckel.** "Bardejovský katechizmus a Stöckel … chcem ich tam dať. Klátik nech robí svoje veci. ak sa to bude aj prekrývať, nevadí." → The **Bardejov Catechism and Stöckel's *Annotationes*** go into the intra-Lutheran register line. Overlap with Klátik's work is accepted.
+- **D. Confessio Bohemica as an axis.** "Áno, vo všetkých loci" → The CB 1575 is read article by article as the **irenic baseline in all four *loci***, not only in §4.1.
+- **E. AC 1581 classification.** "súhlasím" [proposal: "vnímať AC 1581 ako lutherský text s pozostatkom a staroutrakvistické pozície doložiť vlastnými utrakvistickými prameňmi"] → AC 1581 is a **Lutheran-aligned witness carrying Utraquist liturgical residue**. Old-Utraquist positions are to be sourced from genuinely Utraquist witnesses.
+- **F. Chapter language.** "Angličtina (platí 10. 5.)" → **English**, confirming the 2026-05-10 decision.
+- **G. Canonical outline.** "Outline.md v koreni" → The root `../Outline.md` (English, Option B) is **canonical**. `Chapter_Outline.md` (the Slovak port of the v02 annotation) is marked superseded, not deleted.
+- **H. CB clarifying sentence in the HE article.** "súhlasím, urobme to" → After verification, one clarifying sentence on CB art. XIII is to be added to the HE article. **Michal makes the edit himself**; the draft wording is recorded in `../Revision_Notes.md`.
+- **I. Pressius.** "áno, výborne. skúsme tú agendu získať a spracovať" → Acquire and process Zemek 2006 on Pressius's agenda. Done in the session: `../Sources/Zemek_2006.md`.
+
+*Implementation notes: Claude's proposals and consequences, **not** Michal's decisions.*
+
+- **PAIR_006 placement (consequence of B).** PAIR_006 anchors §4.1(c), the intra-Lutheran line; `hymn_pairs.csv` already assigns it §4.1. This **supersedes the v0.1 decision** "PAIR_006 enters as a sub-component of §5".
+- **Option B (May) vs. decision B (today).** In May, Option B *elevated* §5 to an "argumentative pillar". Decision B keeps the directional-reception approach. It *distributes* the reception work into each *locus*, so §5 shrinks to a synthesis. The approach stays; only the placement changes.
+- **§5 content (proposal).** The register synthesis; Tranovský's editorial method (per Grešová-Sekelská); a brief 17th–18th-century outlook (follows from A).
+- **Register spectrum is multi-dimensional (open: Michal's call).** The CB 1575 has "pravé tělo" (sharper than AC 1581 on that marker) yet is silent on *manducatio impiorum*. "CB → AC → BA → CS" is therefore not a single soft-to-sharp line.
+- **Length.** The targets are unchanged: chapter ≈ 8,000–12,000 words; ~12,000–15,000 characters per *locus*.
+
+*Outputs of the Thinking-Layer session (integrated, not redone):*
+
+- `Diagnostic_Matrix_L1_Eucharist_v0.2.md`, renamed from `…_v0.1.md` by Claude Code; its content was already v0.2.
+- `../Sources/Verification_CB1575_ArtXI_XIII_XV.md`. Its key results:
+  - The Lord's Supper article is art. XV; art. XIII covers the sacraments in general.
+  - Art. XIII has judgment language but is silent on *manducatio impiorum*.
+  - Art. XV has "pravé tělo".
+  - Art. XI names a third mark of the church, a candidate marker for the L2 pilot.
+- `../Sources/Zemek_2006.md`. Pressius (Uherský Brod, 1581–86) affirms *manducatio impiorum* explicitly (s. 171, 180); his 1583 church order names the CB 1575 as a doctrinal norm (s. 181–182).
+- A Slovak email to Adriana Sekelská, drafted outside the repo; Michal sends.
+
+*Build-layer findings and choices (Claude Code, 2026-11-30). Each is flagged for Michal's review.*
+
+- **Yellow: version number.** This revision is v0.5, not v0.4; see the numbering note in the header.
+- **Yellow: Bardejov Catechism dating corrected from 1556 to 1581.**
+  - *The two works.* The repo's "Bardejov Catechism (1556)" (Option B text, 2026-05-10) conflated two works:
+    - **Stöckel's Latin *Catechesis D. Leonarti Stöckelii pro iuventute Bartphensi composita***, a manuscript dated "Anno 1556, 10. calend. Junii". The colophon was read on f. 55r of Michal's local scans. Michal's own Stöckel article cites it as Debrecen, Tiszántúli Református Egyházkerületi és Kollégiumi Levéltár, R 620/7 (see `../Drafts/Theologos_Style_Guide.md` §3.1).
+    - **The Slovak printed *Bardejov Catechism***, i.e. *Katechysmus Dr. Martina Luthera*, printed by Dávid Gutgesell in Bardejov in **1581**. Evidence: the imprint page of the SNK facsimile edition (Martin, 2013; ISBN 978-80-8149-019-4; Michal's local final print mock-up) and a library catalogue record. Ďurovič's "Ako Bardejovský katechizmus modifikoval Luthera" concerns this print.
+  - *What changed.* Where the repo said "Bardejov Catechism (1556)", the root outline, `../CLAUDE.md`, the Claude Desktop instructions and this plan now name both works with their own dates.
+  - *Consequence.* The 1581 print falls inside the core period (A), the same year as AC 1581. Decision C names the catechism and Stöckel separately, so it is unaffected.
+- **Taxonomy (task 6).** `confessional_positions.csv` L1.1 UTRAQUIST NEO: "Art. XIX-XX" → "Art. XV (+ art. XIII)". The rows L1.1, L1.3 and L1.5 UTRAQUIST OLD are marked pending re-sourcing (decision E); nothing was deleted or invented. The wrong article number entered in `e7408da` (2026-03-24), the commit that created the taxonomy; see `../Gotchas.md`.
+- **Source Index (task 7).**
+  - Added: `Zemek_2006`, `CoenaDomBoh_2006`, `Stockel_Annotationes_1561`, `Stockel_Catechesis_1556`, `BardKat_1581`.
+  - Not added, because it could not be verified against a catalogue: Zemek 2003 (*SCetH* 33).
+  - The *Coena Dominica Bohemica* chapter page ranges are citation-attested only and carry ⚠.
+- **Red, left for Michal:** the M2 / "pravý" reformulation in the HE article; whether the HE article acknowledges Halama's Utraquist-provenance classification of the AC 1581; the optional Pressius comparator footnote; matrix H1 (Stöckel's register); the §5 framing of the multi-dimensional spectrum. No thesis wording and no chapter prose were changed.
 
 ---
 

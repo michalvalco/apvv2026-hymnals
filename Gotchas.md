@@ -4,6 +4,29 @@ Process lessons collected during the project. Each entry: what went wrong, why, 
 
 ---
 
+## 2026-11-30 — Search the repo's own status notes and sources before proposing a structure or a hypothesis
+
+**What happened.** In the 2026-11-30 Thinking-Layer session, two Claude errors came from **incomplete repo context**, the same family as the 2026-05-10 entry below:
+
+- **Version 1 of the Claude Code prompt** assumed the chapter was in Slovak and that `CHANGELOG.md` was a general project changelog. The chapter has been English since 2026-05-10 (`Project_Overview.md`, `CLAUDE.md`). `CHANGELOG.md` tracks only the Digital Companion dataset (Keep a Changelog / SemVer). Version 2 of the prompt was rewritten after a check against the repo.
+- **Diagnostic Matrix v0.1** proposed a "soft Melanchthonian" hypothesis for Stöckel. That contradicts Daniel 2011, which was already in `resources/` and summarised in `Project_Overview.md` (2026-05-10 evening update). Matrix v0.2 corrected it.
+
+Two older errors of the same kind surfaced during the Claude Code sync the same day:
+
+- **The wrong CB article number** ("Art. XIX-XX" instead of art. XV + XIII) in `taxonomy/confessional_positions.csv`. It entered with the commit that created the taxonomy (`e7408da`, 2026-03-24). That commit carries no co-author line, but `taxonomy/README.md` credits Claude as design partner, so the error is most likely Claude-generated. It stood unchecked against the Czech text for eight months.
+- **"Bardejov Catechism (1556)"** in `CLAUDE.md`, `Outline.md` and `Project_Overview.md`. It entered with the Option B pivot (`ae78f7d`, Co-Authored-By Claude, and `7ef23a9`, 2026-05-10). It conflated Stöckel's Latin *Catechesis* (MS, 1556) with the Slovak printed Bardejov Catechism (Gutgesell, 1581), although the repo already held both facts: `Drafts/Theologos_Style_Guide.md` §3.1 cites the 1556 *Catechesis* manuscript from Michal's own article, and `resources/literature-search-2026-03-24.md` names "the Bardejov Catechism (1581)".
+
+**Why this matters.** A structure or hypothesis built on a wrong premise looks finished, gets copied into instruction files, and then propagates. The 1556 date reached three planning files and a prompt in a single session. In every case the correct fact was already in the repo; it simply wasn't searched.
+
+**How to avoid.**
+1. Before proposing a structure, a hypothesis, or a date, grep the repo's own status notes (`Project_Overview.md` status updates, `Chapter/Chapter_Master_Plan.md` log, `Revision_Notes.md`) and its sources (`Sources/`, `resources/*.md`, `Drafts/` style guides) for the key terms.
+2. Treat dates and article numbers in instruction files (`CLAUDE.md`, prompts) as claims to check, not as ground truth. They are often the *least* verified text in the repo, because they were written fast during pivots.
+3. When a work is named by place ("Bardejov Catechism") rather than by title, confirm which work is meant, and its date, from the item or a catalogue before copying the date forward.
+
+**Where this lesson lives.** This file (project-permanent). Decision log: `Chapter/Chapter_Master_Plan.md` v0.5.
+
+---
+
 ## 2026-05-10 — Verify survey-agent "corrections" repo-wide before applying
 
 **What happened.** The Tier 1 Holeton survey (research-scout agent) confidently claimed that the `Haberkern_2023` entry in `Sources/Source_Index.md` was mis-dated and should be renamed `Haberkern_2016` — citing *Patron Saint and Prophet* (Oxford UP, 2016, ISBN 9780190280734) as the actual book. The rename was applied. Then a repo-wide `Grep` for `Haberkern_2023` revealed two further references:

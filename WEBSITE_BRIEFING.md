@@ -114,7 +114,7 @@ The chapter itself published as richly annotated hypertext:
 - Marginal icons link to relevant visualisations
 - Footnotes expand inline; bibliography links to digital editions
 - Section navigation with progress indicator
-- **The chapter text will be in Slovak** — the interface chrome should be bilingual (SK + EN)
+- **The chapter text will be in English** (decided 2026-05-10, reconfirmed 2026-11-30; this line previously said Slovak) — the interface chrome should be bilingual (SK + EN)
 
 **Data source:** Chapter Markdown (from `Drafts/`) processed through Astro MDX pipeline.
 
