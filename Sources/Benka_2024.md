@@ -1,5 +1,11 @@
 # Benka, Peter (ed.) — Agenda Neosoliensia: Agenda Czeská 1581 a Bystrická agenda 1585 (2024)
 
+> ⚠ **Check before relying on the quotes and pages below (flagged 2026-11-30).** Against the PDF in `resources/` (printed page = PDF page − 1):
+> - The AC quotation ending "…tenť gest hodný Host k stolu Páně" is **not** in Benka or the edition. The text reads "…tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude" (intro p. 77; edition p. 143; AC s. 45: fol. 25r).
+> - The "pp. 78–79" / "p. 79" locators for the AC/BA Eucharist passages correspond to **pp. 76–77** in that PDF.
+>
+> Nothing below has been changed yet; see `Revision_Notes.md`, HE block, rows 7–8, and `Sources/Verification_HE_fn27_fn38.md` §4.
+
 ## Citation
 BENKA, Peter (ed.): *Agenda Neosoliensia.* (= Monumenta Linguae Slovacae, Vol. X; Documenta Theologico-Religionistica, Tomus 2). Bratislava: Univerzita Komenského, 2024. ISBN 978-80-223-5971-9 (print); 978-80-223-6072-2 (online). Available: https://stella.uniba.sk/texty/FIF_monumenta_linguae_slovacae_10.pdf
 

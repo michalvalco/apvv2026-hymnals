@@ -420,6 +420,26 @@ Significant decisions about the chapter's scope, approach, or conventions get lo
   - The *Coena Dominica Bohemica* chapter page ranges are citation-attested only and carry ⚠.
 - **Red, left for Michal:** the M2 / "pravý" reformulation in the HE article; whether the HE article acknowledges Halama's Utraquist-provenance classification of the AC 1581; the optional Pressius comparator footnote; matrix H1 (Stöckel's register); the §5 framing of the multi-dimensional spectrum. No thesis wording and no chapter prose were changed.
 
+**v0.5 addendum (2026-11-30, evening — follow-up to PR #42, branch `planning/2026-11-30-followup`):**
+
+*Approved by Michal on 2026-11-30, as specified in `Chapter/PROMPT_ClaudeCode_FollowUp_PR42_2026-11-30.md`:*
+- **`hymn_pairs.csv` `chapter_section`:** PAIR_001 → §4.2(d); PAIR_003 → "§4(d) pool; §5"; PAIR_004 and PAIR_005 stay §5; PAIR_002 and PAIR_006 unchanged. Applied; see `../CHANGELOG.md` [Unreleased].
+
+*Findings (Claude Code; Michal to review):*
+- **HE fn. 27 and fn. 38: fixed in a v2 copy as tracked changes.** File: `Drafts/…Final for HE (citation-fixes) v2.docx`; the original is untouched. Evidence is in `Sources/Verification_HE_fn27_fn38.md`.
+  - fn. 27: the English quote is **Ep. VII ¶16 (thesis 7)**, Triglotta Latin p. 812 / English p. 813, with SD VII ¶60 as cross-reference. The "Veracissime…" Latin was not verbatim from the edition and is replaced.
+  - fn. 38: the article's "duchovně **i** podstatně" is the 1575 text in *Sněmy české* IV (1886), p. 197. Hrejsa 1912 (now located in MZK Kramerius) prints the 1609/10 text "duchovně **a** podstatně" at p. 711.
+  - The art. XIII page for decision H is *Sněmy české* IV, p. 195 (Hrejsa p. 710); the sentence is not inserted.
+- **Bardejov Catechism (1581) on the Supper.** Read from the facsimile pages of the SNK 2013 edition. BK p. 36, ll. 17–21: "Geſt prawé Tielo a prawa Krew Pána naſſeho Gežijſſe Kryſta / nám Křeſtiánům k Gedenij a ku Pitij / pod ſpůſobu Chléb a Wijna / od ſamého Kryſta Pána vſtanowéna". This is Luther's "der wahre Leib und Blut … unter dem Brot und Wein", **with "prawé"**.
+  - Worthiness (BK p. 38, ll. 16–28) is faith in "Za wás". It is silent on what the unworthy receive (M1 silent), as in Luther's Small Catechism.
+  - Consequence (matrix data issue 5): the omission of "pravé" in AC 1581 is specific to that compilation, not to print as a medium.
+- **German model of the AC admonition (Task 3a).** Benka names the AC's models only in general: the preface (fol. A3r) cites the Wittenberg, Brandenburg and Württemberg agendas, with Wittenberg as the base (Benka 2024, pp. 15–16 of the PDF). He does **not** identify the German source of the Lord's Supper admonition (edition pp. 142–143; AC s. 43–45: fol. 24–25). So it stays open whether the absence of "pravé" was inherited from that model or chosen by the compilers.
+- ***Coena Dominica Bohemica* contents (Task 3b).** Verified from the scanned table of contents: Just, "Bratrské agendy k večeři Páně", from p. 39; Halama, "Utrakvistické agendy k večeři Páně", from p. 133, the last item in the volume. The label Halama gives the AC 1581 could **not** be seen; it needs the book.
+- **HE article: two further critical items found while checking Benka** (`../Revision_Notes.md` rows 7–8):
+  - The AC worthy-reception formula is misquoted in the article: "tenť gest hodný Host k stolu Páně" instead of "tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude".
+  - Benka is cited at pp. 78–79 where the PDF in `resources/` has pp. 76–77.
+  - Neither is changed in the v2 copy; both are Michal's call. The same two issues run through `Sources/Benka_2024.md`, `Sources/Verification_PAIR_006.md` and the PAIR_006 data rows, which are **left unchanged pending Michal's check against the printed book**.
+
 ---
 
 *This master plan is a living document. Update as the chapter progresses through phases and as decisions accumulate.*

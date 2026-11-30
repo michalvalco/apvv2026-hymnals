@@ -1,5 +1,11 @@
 # Verification Dossier — PAIR_006_AC_BA_EUCHARIST
 
+> ⚠ **Re-check flagged 2026-11-30.** Against the Benka PDF in `resources/`:
+> - The AC quotation used below ("…tenť gest hodný Host k stolu Páně") is not in Benka or the edition. The text reads "…tent' zůstáwá w Pánu Krystu a Krystus w něm / a wěčně žiw bude" (Benka intro p. 77; edition p. 143).
+> - Benka's "pp. 78–79" are pp. 76–77 in that PDF.
+>
+> The pair's substance (AC without *manducatio impiorum*; BA with it) is confirmed on pp. 76–77, and the BA there also has "prawe Tielo … prawa krew" (rkp. s. 35). The quotation and the page numbers need correcting once Michal has checked the printed book. See `Revision_Notes.md`, HE block, rows 7–8.
+
 **Status:** **VERIFIED** as of 2026-05-08.
 **Subject pair:** `PAIR_006_AC_BA_EUCHARIST` — Eucharistic stratification within one codex: Agenda Česká 1581 (moderate Czech printed register) → Bystrická agenda 1585 (manuscript supplement, hard Lutheran *manducatio impiorum*).
 **Trust signature upgrade:** `FACTUAL` / `DOCUMENTED` / **`PRIMARY_PENDING` → `VERIFIED`**.

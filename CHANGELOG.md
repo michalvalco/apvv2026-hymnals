@@ -34,6 +34,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and
   pp. 131-150"), as `SCHEMA.md` defines the field. The unverified claim
   "elevation and adoration rubrics preserved" was moved, verbatim, into
   `notes`, where it is flagged as unverified.
+- `taxonomy/hymn_pairs.csv`, `chapter_section` (approved by Michal
+  2026-11-30, following the decision that every chapter locus ends with a
+  reception test): `PAIR_001_AY_PANNA` §5 → **§4.2(d)**;
+  `PAIR_003_BA_CS_TARGET` §5 → **"§4(d) pool; §5"**. `PAIR_004` and
+  `PAIR_005` stay §5; `PAIR_002` and `PAIR_006` (§4.1) are unchanged.
 
 ## [0.1.0] — 2026-05-07
 
