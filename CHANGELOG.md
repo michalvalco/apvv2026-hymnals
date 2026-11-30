@@ -29,6 +29,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/) and
 - `taxonomy/confessional_positions.csv`, rows L1.2 and L1.3 / UTRAQUIST /
   NEO: a short note records that `AgCeska_1581` is kept as a neo-Utraquist
   witness under the same decision.
+- `taxonomy/confessional_positions.csv`, row L1.1 / UTRAQUIST / OLD:
+  `source_reference` reduced to its locator ("Mass rite in Benka ed.
+  pp. 131-150"), as `SCHEMA.md` defines the field. The unverified claim
+  "elevation and adoration rubrics preserved" was moved, verbatim, into
+  `notes`, where it is flagged as unverified.
 
 ## [0.1.0] — 2026-05-07
 
